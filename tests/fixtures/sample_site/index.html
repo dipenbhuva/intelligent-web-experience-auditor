@@ -1,0 +1,54 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Northwind</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+  <meta property="og:title" content="Northwind Roasters">
+  <link rel="stylesheet" href="/css/site.css">
+  <script src="/js/vendor.js"></script>
+  <script src="https://cdn.example-analytics.test/tag.js"></script>
+  <script src="/js/app.js" defer></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","name":"Northwind"},{"@type":["WebSite","Thing"]}]}</script>
+  <style>body { margin: 0 }</style>
+</head>
+<body>
+  <header>
+    <a href="/"><img src="/img/logo.png"></a>
+    <nav>
+      <a href="/about">About us</a>
+      <a href="/about#team">Team</a>
+      <a href="/menu.pdf">Menu (PDF)</a>
+      <a href="/private/staff">Staff</a>
+      <a href="https://social.example.test/northwind">Follow us</a>
+      <a href="mailto:hello@northwind.test">Email</a>
+    </nav>
+  </header>
+  <main>
+    <h2>Coffee that “wakes up” the neighbourhood</h2>
+    <p>We roast small batches every   Tuesday and deliver within two days.</p>
+    <h4>Why people stay</h4>
+    <p>Subscriptions pause any time. <a href="/about">Click here</a> to learn how we source.</p>
+    <img src="/img/roaster.jpg" alt="A drum roaster mid-cycle" width="800" height="600">
+    <img src="/img/beans.jpg" alt="">
+    <img src="/img/cup.jpg">
+    <img src="/img/bag.jpg" alt="A kraft bag of beans" loading="lazy" width="400" height="400">
+    <img src="/img/van.jpg" alt="Delivery van">
+    <a href="/subscribe">Start a subscription</a>
+    <a href="/subscribe">Start a subscription</a>
+    <a href="/contact">Contact the roastery</a>
+    <button><svg viewBox="0 0 10 10"><path d="M0 0h10"/></svg></button>
+    <button aria-label="Open cart"><svg viewBox="0 0 10 10"></svg></button>
+    <form action="/newsletter">
+      <input type="email" name="email" placeholder="you@example.com">
+      <input type="text" name="first_name" id="first-name">
+      <label for="first-name">First name</label>
+      <label>City <input type="text" name="city"></label>
+      <input type="hidden" name="source" value="home">
+      <input type="submit" value="Join">
+    </form>
+    <heading>A custom element that must not break extraction</heading>
+  </main>
+  <script>window.secretScriptText = "must not appear in visible text";</script>
+</body>
+</html>

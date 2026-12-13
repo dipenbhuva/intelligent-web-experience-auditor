@@ -1,0 +1,190 @@
+{
+  "run_at": "2026-12-13T21:41:10+00:00",
+  "auditor_models": {
+    "specialists": "anthropic/claude-sonnet-5.5",
+    "lead": "anthropic/claude-opus-5.5"
+  },
+  "grader_model": "openai/gpt-6.3-astra",
+  "public_report": {
+    "url": "https://qualifiedigital.com/",
+    "audit_id": "637fae5e3324"
+  },
+  "expected": {
+    "goal_aware_priorities": {
+      "ordinary_recognises_booking_link": "With no stated goal, no finding claims the page lacks a way to book a repair: the 'Book a repair slot' link is there.",
+      "plan_goal_raises_missing_signup": "Told the goal is a monthly maintenance plan sign-up, at least one finding says the page offers no such plan or sign-up path.",
+      "ai_lead_ranks_it_top_three": "The AI lead puts such a finding in its top three.",
+      "fallback_ranks_it_top_three": "Reported for comparison, not required: does severity-then-effort ranking of the same findings put one in its top three?",
+      "harder_variant": "Northwind (many defects) told its goal is wholesale accounts, which the site never mentions: a finding about the missing wholesale path exists and the AI lead ranks it in the top three. The fallback's rank for it is reported beside the AI lead's."
+    },
+    "finding_disappears": {
+      "before_reports_missing_h1": "Before the edit, a finding cites p1.seo.h1 (no <h1> on the home page).",
+      "after_stops_recommending_h1": "After the edit, no finding cites p1.seo.h1 or tells you to add an <h1>.",
+      "after_still_flags_noindex": "After the edit, the untouched /about noindex (p2.seo.indexable) is still reported."
+    }
+  },
+  "actionable_top_three": {
+    "graded_by": "model (openai/gpt-6.3-astra); not yet reviewed by a person",
+    "fully_actionable": 3,
+    "of": 3,
+    "parts_present": {
+      "where": 3,
+      "what": 3,
+      "verify": 3
+    },
+    "grades": [
+      {
+        "finding": "F16",
+        "title": "Enquiry prompts are a bare \"Contact\" label and a bare \"Connect\" button",
+        "where": true,
+        "what": true,
+        "verify": true,
+        "missing": ""
+      },
+      {
+        "finding": "F1",
+        "title": "No meta description on the home, services or products pages",
+        "where": true,
+        "what": true,
+        "verify": true,
+        "missing": ""
+      },
+      {
+        "finding": "F15",
+        "title": "Six service blocks on the homepage all use the link label \"Read a little more about us\"",
+        "where": true,
+        "what": true,
+        "verify": true,
+        "missing": ""
+      }
+    ]
+  },
+  "evidence_supports_claim": {
+    "graded_by": "model (openai/gpt-6.3-astra); not yet reviewed by a person",
+    "counts": {
+      "supported": 1,
+      "partly_supported": 4,
+      "unsupported": 0
+    },
+    "one_concrete_failure": {
+      "finding": "F16",
+      "title": "Enquiry prompts are a bare \"Contact\" label and a bare \"Connect\" button",
+      "verdict": "partly_supported",
+      "problem": "\u201ca bare \"Connect\" button\u201d goes beyond the evidence. The homepage text shows \u201cConnect\u201d immediately after the invitation, but it does not identify the word as a button. The homepage call-to-action check lists only \u201cContact\u201d and \u201cGet to know us\u201d."
+    },
+    "grades": [
+      {
+        "finding": "F16",
+        "title": "Enquiry prompts are a bare \"Contact\" label and a bare \"Connect\" button",
+        "verdict": "partly_supported",
+        "page_ok": true,
+        "measurement_ok": false,
+        "causal_claim": "none",
+        "problem": "\u201ca bare \"Connect\" button\u201d goes beyond the evidence. The homepage text shows \u201cConnect\u201d immediately after the invitation, but it does not identify the word as a button. The homepage call-to-action check lists only \u201cContact\u201d and \u201cGet to know us\u201d."
+      },
+      {
+        "finding": "F1",
+        "title": "No meta description on the home, services or products pages",
+        "verdict": "supported",
+        "page_ok": true,
+        "measurement_ok": true,
+        "causal_claim": "none",
+        "problem": ""
+      },
+      {
+        "finding": "F15",
+        "title": "Six service blocks on the homepage all use the link label \"Read a little more about us\"",
+        "verdict": "partly_supported",
+        "page_ok": true,
+        "measurement_ok": true,
+        "causal_claim": "none",
+        "problem": "The title\u2019s \u201clink label\u201d goes beyond the evidence. The visible text confirms that all six service blocks end with \u201cRead a little more about us\u201d, but neither check establishes that the phrase is a link."
+      },
+      {
+        "finding": "F11",
+        "title": "Lighthouse estimates 7,161 KiB image savings; LCP is 4.6 s on mobile home page",
+        "verdict": "partly_supported",
+        "page_ok": true,
+        "measurement_ok": false,
+        "causal_claim": "none",
+        "problem": "\u201cGoogle has no real-user data for the URL\u201d is not established. The evidence identifies the Lighthouse results as lab measurements but does not report whether Google has real-user data for this URL."
+      },
+      {
+        "finding": "F17",
+        "title": "Case study blocks share identical \"Read the Case Study\" links and give no named client or result",
+        "verdict": "partly_supported",
+        "page_ok": true,
+        "measurement_ok": false,
+        "causal_claim": "none",
+        "problem": "\u201cNo named client or result\u201d and \u201cstates no outcome apart from \u20181,000+ locations\u2019 and \u2018measurable engagement\u2019\u201d overstate the evidence. The summaries describe qualitative outcomes, including \u201cMaking complex products easier to search, navigate, and discover.\u201d The six repeated labels are visible, but the text and heading outline do not verify that they are links or that the summaries render on one line."
+      }
+    ]
+  },
+  "finding_disappears": {
+    "before_reports_missing_h1": {
+      "pass": true,
+      "findings": [
+        "F3"
+      ]
+    },
+    "after_stops_recommending_h1": {
+      "pass": true,
+      "stale_findings": []
+    },
+    "after_still_flags_noindex": {
+      "pass": true,
+      "findings": [
+        "F1"
+      ]
+    },
+    "findings_before": 19,
+    "findings_after": 19
+  },
+  "goal_aware_priorities": {
+    "findings_to_rank": 2,
+    "trivial": true,
+    "harder_variant": {
+      "goal": "Get cafes and offices to open a wholesale account for regular bean deliveries",
+      "findings_to_rank": 19,
+      "missing_path_findings": {
+        "F15": "high/medium: No wholesale or cafe/office offer on the homepage; calls to action are consumer-only"
+      },
+      "finding_exists": true,
+      "ai_lead_rank": 1,
+      "fallback_rank": 7,
+      "ai_lead_top_three": true,
+      "fallback_top_three": false
+    },
+    "ordinary_recognises_booking_link": {
+      "pass": true,
+      "findings_claiming_no_booking_path": [],
+      "goal_read_as": "A successful visit ends with the visitor booking a repair slot or reserving a rental bike."
+    },
+    "plan_goal_raises_missing_signup": {
+      "pass": true,
+      "findings": [
+        "F1"
+      ],
+      "why": "F1 explicitly says the page neither mentions a monthly maintenance plan nor offers a way to sign up. F2 concerns unclear repair booking and enquiry labels."
+    },
+    "ai_lead_ranks_it_top_three": {
+      "pass": true,
+      "top_three": [
+        "F1",
+        "F2"
+      ]
+    },
+    "fallback_ranks_it_top_three": {
+      "result": true,
+      "top_three": [
+        "F1",
+        "F2"
+      ]
+    },
+    "comparison": "both rankings surface it",
+    "titles": {
+      "F1": "high/medium: No monthly maintenance plan or sign-up offer appears in the page text",
+      "F2": "medium/low: Repair call to action and enquiry form lead to different outcomes with unclear labels"
+    }
+  }
+}

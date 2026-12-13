@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#d3ebe4">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#12201d">
+  <title>Pane — web experience auditor</title>
+  <meta name="description" content="Audit a public website with a team of AI agents. Every finding links to the evidence it was drawn from.">
+  <link rel="icon" href="/static/icon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+  <!-- The site under audit, set large behind the glass. Decorative: the same host is in the page heading. -->
+  <div class="backdrop" id="backdrop" aria-hidden="true" data-nsd-anchor="type"></div>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="bar glass">
+    <a class="bar__brand" href="/">Pane</a>
+    <span class="bar__role">Web experience auditor</span>
+    <nav class="bar__nav" aria-label="Report sections" id="section-nav" hidden>
+      <a href="#pagespeed">PageSpeed</a>
+      <a href="#fix-first">Fix first</a>
+      <a href="#findings">Findings</a>
+      <a href="#evidence">Evidence</a>
+      <a href="#run-details">Run details</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="intro panel glass" id="intro" aria-labelledby="intro-title">
+      <h1 id="intro-title">Audit a site and see the evidence behind every finding.</h1>
+      <p class="lede">
+        Pane reads a public site’s HTML and headers, runs fixed checks, then has four AI specialists
+        explain what matters and what to change. A finding that cannot point at something on the
+        site is rejected before you see it.
+      </p>
+
+      <form class="command" id="audit-form" novalidate data-nsd-interaction>
+        <div class="field field--grow">
+          <label for="url">Website address</label>
+          <input id="url" name="url" type="text" inputmode="url" autocomplete="url" spellcheck="false"
+                 autocapitalize="none" placeholder="example.com" required aria-describedby="url-help form-error">
+        </div>
+        <div class="field">
+          <label for="max-pages">Pages to read</label>
+          <select id="max-pages" name="max_pages">
+            <option value="1">1 page</option>
+            <option value="2">2 pages</option>
+            <option value="3" selected>3 pages</option>
+            <option value="5">5 pages</option>
+          </select>
+        </div>
+        <button class="button" type="submit" id="submit">Run audit</button>
+        <div class="field field--full">
+          <label for="goal">What is this site meant to achieve? <span class="field__optional">Optional</span></label>
+          <input id="goal" name="goal" type="text" maxlength="300" autocomplete="off"
+                 placeholder="e.g. Get marketing leaders to book a discovery call" aria-describedby="goal-help">
+          <p class="field__help" id="goal-help">
+            Findings are ranked by how much they hurt this goal. Leave it empty and the AI works out the goal from the site and shows you what it assumed.
+          </p>
+        </div>
+        <p class="command__help" id="url-help">
+          Public sites only. robots.txt is obeyed, JavaScript is not run. Takes about a minute.
+          Scores come from the fixed checks; explanations and priorities come from AI and cite those checks.
+        </p>
+        <p class="command__error" id="form-error" role="alert" hidden></p>
+      </form>
+
+      <section class="recent" id="recent" aria-labelledby="recent-title" hidden>
+        <h2 id="recent-title">Earlier audits on this machine</h2>
+        <ul id="recent-list"></ul>
+      </section>
+    </section>
+
+    <section class="run glass" id="run" aria-labelledby="run-title" hidden>
+      <div class="run__head">
+        <h2 id="run-title">Auditing</h2>
+        <p id="run-status" role="status" aria-live="polite"></p>
+      </div>
+      <ol class="pipeline" id="pipeline"></ol>
+    </section>
+
+    <div id="report" hidden></div>
+  </main>
+
+  <noscript><p class="noscript">Pane needs JavaScript to run an audit. The JSON API is at <code>/docs</code>.</p></noscript>
+  <script src="/static/app.js" type="module"></script>
+</body>
+</html>

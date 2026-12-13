@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <style>
+    .frame { fill: none; stroke: #1f5a4c; stroke-width: 3; }
+    .pane { fill: #1f5a4c; opacity: .28; }
+    @media (prefers-color-scheme: dark) { .frame { stroke: #8fd6c1; } .pane { fill: #8fd6c1; } }
+  </style>
+  <rect class="pane" x="5" y="5" width="22" height="22" rx="5"/>
+  <rect class="frame" x="5" y="5" width="22" height="22" rx="5"/>
+  <path class="frame" d="M16 5v22"/>
+</svg>

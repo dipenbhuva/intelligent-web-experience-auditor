@@ -1,0 +1,1862 @@
+{
+  "id": "9e17d81d7386",
+  "url": "https://qualifiedigital.com/",
+  "created_at": "2026-12-13T22:38:07.314460Z",
+  "duration_ms": 55756.3,
+  "pages": [
+    {
+      "url": "https://qualifiedigital.com/",
+      "status_code": 200,
+      "title": "Qualified Digital | Customer Experience Company",
+      "elapsed_ms": 217.9,
+      "html_bytes": 47290,
+      "word_count": 787
+    },
+    {
+      "url": "https://qualifiedigital.com/services/",
+      "status_code": 200,
+      "title": "Services | Qualified Digital",
+      "elapsed_ms": 198.0,
+      "html_bytes": 49989,
+      "word_count": 915
+    },
+    {
+      "url": "https://qualifiedigital.com/products/",
+      "status_code": 200,
+      "title": "Our Products | Qualified Digital",
+      "elapsed_ms": 299.0,
+      "html_bytes": 33329,
+      "word_count": 295
+    }
+  ],
+  "business": {
+    "business_type": "A customer experience agency offering consulting and technology services, plus two software products.",
+    "audience": "Enterprise brands and their marketing and digital teams, with case studies centred on healthcare, and also job candidates.",
+    "primary_goal": "enquiries",
+    "goal_statement": "A successful visit leads a prospective client to get in touch with the agency about its services or products, after reading its capabilities and case studies.",
+    "supporting_quotes": [
+      "We’re Qualified Digital, a customer experience company connecting strategy, creative, data, AI, and technology to make experiences feel connected.",
+      "Our products are built to solve real problems, speed up complex work, and scale across teams and systems.",
+      "Co-creating experience and impact with Brands we love."
+    ],
+    "confidence": 0.7,
+    "source": "inferred",
+    "stated_goal": null
+  },
+  "scores": [
+    {
+      "dimension": "seo",
+      "score": 54,
+      "passed": 6,
+      "warned": 6,
+      "failed": 9,
+      "summary": "All three pages crawled are indexable and have reasonable titles, but each lacks a meta description, an <h1>, a canonical link, Open Graph tags and JSON-LD. Lighthouse scores the home page 82/100 for SEO, with the missing meta description and missing image alt attributes as its failures.",
+      "lighthouse": 82,
+      "findings": 5,
+      "worst_severity": "high"
+    },
+    {
+      "dimension": "accessibility",
+      "score": 26,
+      "passed": 4,
+      "warned": 5,
+      "failed": 9,
+      "summary": "Across all three crawled pages the <html> element has no lang attribute, the logo link has no accessible name, and some images have no alt attribute. Lighthouse scores the home page's accessibility at 83/100 and independently confirms missing alt text, the unnamed logo link, low colour contrast, small touch targets and heading order issues.",
+      "lighthouse": 83,
+      "findings": 5,
+      "worst_severity": "high"
+    },
+    {
+      "dimension": "performance",
+      "score": 70,
+      "passed": 15,
+      "warned": 3,
+      "failed": 6,
+      "summary": "The HTML itself is fast, compressed and small on all three pages checked, and Lighthouse reports no layout shift or blocking time on the home page. The weak spots are image delivery (very large estimated savings, no lazy loading, no width/height) and render-blocking CSS, which Lighthouse ties to a 4.7 s mobile Largest Contentful Paint.",
+      "lighthouse": 77,
+      "findings": 5,
+      "worst_severity": "high"
+    },
+    {
+      "dimension": "content",
+      "score": null,
+      "passed": 0,
+      "warned": 0,
+      "failed": 0,
+      "summary": "The site states what it is in one clear sentence and gives a full services list and case study links. The path to an enquiry is thin: the only conversion label the crawler found is a bare \"Contact\", and the home page's main in-body link goes to an about-style page. Much of the copy is abstract, and the products page says little about what each product does or who it is for.",
+      "lighthouse": null,
+      "findings": 4,
+      "worst_severity": "high"
+    }
+  ],
+  "pagespeed": {
+    "url": "https://qualifiedigital.com/",
+    "strategy": "mobile",
+    "lighthouse_version": "13.7.0",
+    "fetched_at": "2026-12-13T22:37:14.828Z",
+    "categories": {
+      "performance": 77,
+      "accessibility": 83,
+      "best-practices": 100,
+      "seo": 82
+    },
+    "metrics": [
+      {
+        "id": "lcp",
+        "label": "Largest Contentful Paint",
+        "display": "4.7 s",
+        "status": "fail",
+        "source": "lab"
+      },
+      {
+        "id": "cls",
+        "label": "Cumulative Layout Shift",
+        "display": "0",
+        "status": "pass",
+        "source": "lab"
+      },
+      {
+        "id": "tbt",
+        "label": "Total Blocking Time",
+        "display": "0 ms",
+        "status": "pass",
+        "source": "lab"
+      },
+      {
+        "id": "fcp",
+        "label": "First Contentful Paint",
+        "display": "2.3 s",
+        "status": "warn",
+        "source": "lab"
+      },
+      {
+        "id": "speed-index",
+        "label": "Speed Index",
+        "display": "5.3 s",
+        "status": "warn",
+        "source": "lab"
+      }
+    ],
+    "field_overall": null,
+    "report_url": "https://pagespeed.web.dev/analysis?url=https%3A%2F%2Fqualifiedigital.com%2F"
+  },
+  "evidence": [
+    {
+      "id": "p1.seo.title",
+      "dimension": "seo",
+      "check": "title",
+      "status": "pass",
+      "page_url": "https://qualifiedigital.com/",
+      "summary": "<title> is 47 characters.",
+      "snippet": "Qualified Digital | Customer Experience Company",
+      "data": {
+        "length": 47,
+        "recommended": [
+          15,
+          60
+        ]
+      },
+      "weight": 3
+    },
+    {
+      "id": "p1.seo.meta-description",
+      "dimension": "seo",
+      "check": "meta-description",
+      "status": "fail",
+      "page_url": "https://qualifiedigital.com/",
+      "summary": "No meta description found.",
+      "snippet": null,
+      "data": {},
+      "weight": 2
+    },
+    {
+      "id": "p1.seo.h1",
+      "dimension": "seo",
+      "check": "h1",
+      "status": "fail",
+      "page_url": "https://qualifiedigital.com/",
+      "summary": "No <h1> on the page.",
+      "snippet": null,
+      "data": {},
+      "weight": 2
+    },
+    {
+      "id": "p1.seo.canonical",
+      "dimension": "seo",
+      "check": "canonical",
+      "status": "warn",
+      "page_url": "https://qualifiedigital.com/",
+      "summary": "No <link rel=\"canonical\">.",
+      "snippet": null,
+      "data": {},
+      "weight": 1
+    },
+    {
+      "id": "p1.seo.indexable",
+      "dimension": "seo",
+      "check": "indexable",
+      "status": "pass",
+      "page_url": "https://qualifiedigital.com/",
+      "summary": "No noindex directive in meta robots or X-Robots-Tag.",
+      "snippet": null,
+      "data": {},
+      "weight": 3
+    },
+    {
+      "id": "p1.seo.open-graph",
+      "dimension": "seo",
+      "check": "open-graph",
+      "status": "fail",
+      "page_url": "https://qualifiedigital.com/",
+      "summary": "Missing Open Graph tags: og:title, og:description, og:image.",
+      "snippet": null,
+      "data": {
+        "missing": [
+          "og:title",
+          "og:description",
+          "og:image"
+        ]
+      },
+      "weight": 1
+    },
+    {
+      "id": "p1.seo.structured-data",
+      "dimension": "seo",
+      "check": "structured-data",
+      "status": "warn",
+      "page_url": "https://qualifiedigital.com/",
+      "summary": "No JSON-LD structured data in the HTML.",
+      "snippet": null,
+      "data": {},
+      "weight": 1
+    },
+    {
+      "id": "p1.a11y.lang",
+      "dimension": "accessibility",
+      "check": "lang",
+      "status": "fail",
+      "page_url": "https://qualifiedigital.com/",
+      "summary": "<html> has no lang attribute.",
+      "snippet": null,
+      "data": {},
+      "weight": 2
+    },
+    {
+      "id": "p1.a11y.image-alt",
+      "dimension": "accessibility",
+      "check": "image-alt",
+      "status": "fail",
+      "page_url": "https://qualifiedigital.com/",
+      "summary": "9 of 67 images have no alt attribute.",
+      "snippet": "<img loading=\"lazy\"/>\n<img loading=\"lazy\"/>\n<img loading=\"lazy\"/>\n<img loading=\"lazy\"/>",
+      "data": {
+        "images": 67,
+        "missing_alt": 9
+      },
+      "weight": 3
+    },
+    {
+      "id": "p1.a11y.control-names",
+      "dimension": "accessibility",
+      "check": "control-names",
+      "status": "fail",
+      "page_url": "https://qualifiedigital.com/",
+      "summary": "1 links or buttons have no accessible name.",
+      "snippet": "<a class=\"global-header__logo\" href=\"/\"><svg fill=\"none\" viewbox=\"0 0 145 25\"> <path clip-rule=\"evenodd\" d=\"M15.977 8.90795L20.5791 13.4088C20.6401 12.9537 20.6731 12.4621 20.6731 11.929C20.6731 6.90723 17.1112 3.37841 12.1175 3.37841C7.12…",
+      "data": {
+        "count": 1
+      },
+      "weight": 3
+    },
+    {
+      "id": "p1.a11y.heading-order",
+      "dimension": "accessibility",
+      "check": "heading-order",
+      "status": "warn",
+      "page_url": "https://qualifiedigital.com/",
+      "summary": "Heading levels skip 1 time(s).",
+      "snippet": "h2 “Featured Work” -> h4 “A first-year care experience built around the memb”",
+      "data": {
+        "skips": 1
+      },
+      "weight": 1
+    },
+    {
+      "id": "p1.a11y.zoom",
+      "dimension": "accessibility",
+      "check": "zoom",
+      "status": "pass",
+      "page_url": "https://qualifiedigital.com/",
+      "summary": "Viewport is set and zoom is allowed.",
+      "snippet": "width=device-width",
+      "data": {},
+      "weight": 2
+    },
+    {
+      "id": "p1.a11y.link-text",
+      "dimension": "accessibility",
+      "check": "link-text",
+      "status": "pass",
+      "page_url": "https://qualifiedigital.com/",
+      "summary": "None of the 27 links use generic text such as “click here”.",
+      "snippet": null,
+      "data": {},
+      "weight": 1
+    },
+    {
+      "id": "p1.perf.response-time",
+      "dimension": "performance",
+      "check": "response-time",
+      "status": "pass",
+      "page_url": "https://qualifiedigital.com/",
+      "summary": "HTML document arrived in 218 ms (single request from the audit server).",
+      "snippet": null,
+      "data": {
+        "elapsed_ms": 217.9,
+        "thresholds_ms": [
+          800,
+          1800
+        ]
+      },
+      "weight": 3
+    },
+    {
+      "id": "p1.perf.html-size",
+      "dimension": "performance",
+      "check": "html-size",
+      "status": "pass",
+      "page_url": "https://qualifiedigital.com/",
+      "summary": "HTML document is 46 KB uncompressed.",
+      "snippet": null,
+      "data": {
+        "html_kb": 46.2
+      },
+      "weight": 1
+    },
+    {
+      "id": "p1.perf.compression",
+      "dimension": "performance",
+      "check": "compression",
+      "status": "pass",
+      "page_url": "https://qualifiedigital.com/",
+      "summary": "HTML is served compressed (gzip).",
+      "snippet": "content-encoding: gzip",
+      "data": {},
+      "weight": 2
+    },
+    {
+      "id": "p1.perf.caching",
+      "dimension": "performance",
+      "check": "caching",
+      "status": "pass",
+      "page_url": "https://qualifiedigital.com/",
+      "summary": "Cache-Control header is set on the document.",
+      "snippet": "cache-control: public,max-age=0,must-revalidate",
+      "data": {},
+      "weight": 1
+    },
+    {
+      "id": "p1.perf.blocking-scripts",
+      "dimension": "performance",
+      "check": "blocking-scripts",
+      "status": "warn",
+      "page_url": "https://qualifiedigital.com/",
+      "summary": "1 external scripts in <head> load without async or defer.",
+      "snippet": "https://consent.cookiebot.com/uc.js",
+      "data": {
+        "count": 1
+      },
+      "weight": 3
+    },
+    {
+      "id": "p1.perf.third-party-scripts",
+      "dimension": "performance",
+      "check": "third-party-scripts",
+      "status": "pass",
+      "page_url": "https://qualifiedigital.com/",
+      "summary": "5 scripts, 1 from other hosts, 0.5 KB inline.",
+      "snippet": "https://consent.cookiebot.com/uc.js",
+      "data": {
+        "scripts": 5,
+        "third_party": 1,
+        "inline_kb": 0.5
+      },
+      "weight": 2
+    },
+    {
+      "id": "p1.perf.image-dimensions",
+      "dimension": "performance",
+      "check": "image-dimensions",
+      "status": "fail",
+      "page_url": "https://qualifiedigital.com/",
+      "summary": "67 of 67 images lack width/height, which can cause layout shift while they load.",
+      "snippet": "<img alt=\"Arrow Small\" src=\"/images/icons/icon-arrow-small.svg\"/>\n<img alt=\"Close\" src=\"/images/icons/icon-close.svg\"/>\n<img alt=\"We’re Qualified Digital,\" src=\"https://cdn.sanity.io/images/wj8ukq8i/production/236b218bd0c59874f2dc6e1d7a6c1b78c2e3b797-900x600.jpg\"/>\n<img alt=\"We’re Qualified Digital,\" src=\"https://cdn.sanity.io/images/wj8ukq8i/production/e040b353d2fb67054781f84daac2681a60207705-900x600.jpg\"/>",
+      "data": {
+        "images": 67,
+        "without_dimensions": 67
+      },
+      "weight": 2
+    },
+    {
+      "id": "p1.perf.lazy-images",
+      "dimension": "performance",
+      "check": "lazy-images",
+      "status": "fail",
+      "page_url": "https://qualifiedigital.com/",
+      "summary": "49 of 64 images after the first three do not use loading=\"lazy\".",
+      "snippet": "<img alt=\"We’re Qualified Digital,\" src=\"https://cdn.sanity.io/images/wj8ukq8i/production/e040b353d2fb67054781f84daac2681a60207705-900x600.jpg\"/>\n<img alt=\"We’re Qualified Digital,\" src=\"https://cdn.sanity.io/images/wj8ukq8i/production/4959a7ebd32e187eede04ab336cc892010d0b6b4-1000x900.jpg\"/>\n<img alt=\"We’re Qualified Digital,\" src=\"https://cdn.sanity.io/images/wj8ukq8i/production/daae431c24ba40067efc1e7efed81dcba8cf57bf-1000x900.jpg\"/>\n<img alt=\"CX Strategy\" src=\"https://cdn.sanity.io/images/wj8ukq8i/production/16c1412fdd895eb5c11a4e5f9b693122d1475ad2-1000x1000.png\"/>",
+      "data": {
+        "candidates": 64,
+        "not_lazy": 49
+      },
+      "weight": 1
+    },
+    {
+      "id": "p1.content.word-count",
+      "dimension": "content",
+      "check": "word-count",
+      "status": "pass",
+      "page_url": "https://qualifiedigital.com/",
+      "summary": "787 words of visible text.",
+      "snippet": null,
+      "data": {
+        "words": 787
+      },
+      "weight": 0
+    },
+    {
+      "id": "p1.content.outline",
+      "dimension": "content",
+      "check": "outline",
+      "status": "info",
+      "page_url": "https://qualifiedigital.com/",
+      "summary": "Heading outline (19 headings).",
+      "snippet": "  h2: Connection isn’t what we make,it’s how we work.\n  h2: How we makeit connect.\n    h3: Start with what people need.\n    h3: Give the experience a point of view.\n    h3: Turn intelligence into action.\n    h3: Build the systems that carry the experience.\n    h3: Make every moment more connected.\n    h3: Make great work easier to repeat.\n  h2: Featured Work\n      h4: A first-year care experience built around the member\n      h4: Healthcare that works for every community\n      h4: Bringing content and compliance together\n      h4: A virtually unstoppable Social Innovation Forum\n      h4: Website + Pipeline, made to order\n      h4: A website as legendary as their brand\n      h4: Co-creating experience and impact with Brands we love.\n    h3: We’re proud to be an Adobe Certified Gold Partner.\n    h3: We're more than a bunch of QDees\n  h2: Latest News",
+      "data": {},
+      "weight": 0
+    },
+    {
+      "id": "p1.content.calls-to-action",
+      "dimension": "content",
+      "check": "calls-to-action",
+      "status": "info",
+      "page_url": "https://qualifiedigital.com/",
+      "summary": "2 distinct call-to-action labels.",
+      "snippet": "Contact\nGet to know us",
+      "data": {
+        "labels": [
+          "Contact",
+          "Get to know us"
+        ]
+      },
+      "weight": 0
+    },
+    {
+      "id": "p1.content.page-text",
+      "dimension": "content",
+      "check": "page-text",
+      "status": "info",
+      "page_url": "https://qualifiedigital.com/",
+      "summary": "All 5154 characters of visible text, in source order.",
+      "snippet": "Qualified Digital | Customer Experience Company Services Products Work Insights Careers Contact I'm lost Season 1 of our new podcast \"What's The Hype About...\" is live. Catch the latest episode Your browser does not support the video tag. We’re Qualified Digital, a customer experience company connecting strategy, creative, data, AI, and technology to make experiences feel connected. Connection isn’t what we make, it’s how we work. We’re built to work together, across disciplines, deliverables, and the full customer journey. Our teams blend strategy with creativity, technology with empathy, & insight with action. When everything connects experiences feel effortless and results speak for themselves. Get to know us The Experience of Connection How we make it connect. From strategy to execution, brand to tech, people to platforms. Our capabilities flex across teams and touchpoints to build systems, stories, and experiences. Our Services Services CX Strategy Start with what people need. We connect customer needs, business goals, and experience direction so teams can make smarter decisions from awareness to loyalty. From research and journey mapping to service design, product strategy, testing, and measurement, we turn insight into a clearer path forward. Read a little more about us Services Creative, Brand & Design Give the experience a point of view. We shape the voice, visuals, content, and design systems that help brands show up with clarity and character across every moment. From identity and product design to campaigns and AI-supported exploration, we make experiences feel intentional, useful, and true to the brand. Read a little more about us Services Data & AI Turn intelligence into action. We connect data, analytics, automation, and AI so teams can make better decisions, improve workflows, and create more relevant experiences. From strategy and architecture to activation and optimization, we help intelligence become useful. Read a little more about us Services Technology Build the systems that carry the experience. We create the platforms, integrations, components, and technical foundations that help enterprise experiences run smoothly and scale with confidence. From AEM and DAM to migrations, automation, and QA, we build for what the experience needs next. Read a little more about us Services Marketing Automation Make every moment more connected. We connect journeys, channels, data, and campaigns so brands can show up with more context and relevance across the customer relationship. From lifecycle strategy and segmentation to CRM, orchestration, and measurement, we help the journey keep moving. Read a little more about us Services Work Management Make great work easier to repeat. We design workflows, governance, training, and operating models that help teams move with more clarity, consistency, and confidence. From process design to platform configuration and change management, we help better work happen with less friction. Read a little more about us Featured Work Shaping the future of how brands work. A first-year care experience built around the member Making healthcare onboarding clearer from day one. Read the Case Study Healthcare that works for every community Connecting care across services, stories, and 1,000+ locations. Read the Case Study Bringing content and compliance together Streamlining MLR workflows across enterprise content systems. Read the Case Study A virtually unstoppable Social Innovation Forum Bringing a flagship event online with interaction and measurable engagement. Read the Case Study Website + Pipeline, made to order Turning a website redesign into a demand-generation engine. Read the Case Study A website as legendary as their brand Making complex products easier to search, navigate, and discover. Read the Case Study View all work Drag Me Co-creating experience and impact with Brands we love. We’re proud to be an Adobe Certified Gold Partner. We bring transformative strategy to the entire Adobe ecosystem. From AEM to Workfront, we help teams unlock the full potential of Experience Cloud by building connected systems that move content faster, streamline workflows, and improve the experience. CX Strategy Services Creative, Brand & Design Services Data & AI Services Technology Services Marketing Automation Services Work Management Services We're more than a bunch of QDees Careers at QD 🚀 Katie Chief Experience Officer 📊 Kevin SVP, Data Strategy 👋 Kevin SVP, Technology ⚾ Jaqi Founder & CEO ☀️ Joy Chief Growth Officer 🎉 Allision SVP, Marketing Automation ✌🏾 Jonelle Chief Creative Officer 🖖🏽 Kate Chief Client Officer Latest News Qualified Digital Announces Acquisition of Xpediant Digital to Transform Pharma and Life Sciences Content and Data Operations Read the Article → Qualified Digital Receives Investment from Stella Point Capital to Drive Expansion and Growth Read the Article → “Creating Connections” What We Hold Dear. Read the Article → We are out to connect great brands with healthy solutions... and you're invited. Connect © 2026 Qualified Digital. All Rights Reserved. | Privacy Policy | Cookie Policy Connect 👍🏿 👈🏻 ✌️ 💡 ✨ 👋🏾 🎙",
+      "data": {},
+      "weight": 0
+    },
+    {
+      "id": "p2.seo.title",
+      "dimension": "seo",
+      "check": "title",
+      "status": "pass",
+      "page_url": "https://qualifiedigital.com/services/",
+      "summary": "<title> is 28 characters.",
+      "snippet": "Services | Qualified Digital",
+      "data": {
+        "length": 28,
+        "recommended": [
+          15,
+          60
+        ]
+      },
+      "weight": 3
+    },
+    {
+      "id": "p2.seo.meta-description",
+      "dimension": "seo",
+      "check": "meta-description",
+      "status": "fail",
+      "page_url": "https://qualifiedigital.com/services/",
+      "summary": "No meta description found.",
+      "snippet": null,
+      "data": {},
+      "weight": 2
+    },
+    {
+      "id": "p2.seo.h1",
+      "dimension": "seo",
+      "check": "h1",
+      "status": "fail",
+      "page_url": "https://qualifiedigital.com/services/",
+      "summary": "No <h1> on the page.",
+      "snippet": null,
+      "data": {},
+      "weight": 2
+    },
+    {
+      "id": "p2.seo.canonical",
+      "dimension": "seo",
+      "check": "canonical",
+      "status": "warn",
+      "page_url": "https://qualifiedigital.com/services/",
+      "summary": "No <link rel=\"canonical\">.",
+      "snippet": null,
+      "data": {},
+      "weight": 1
+    },
+    {
+      "id": "p2.seo.indexable",
+      "dimension": "seo",
+      "check": "indexable",
+      "status": "pass",
+      "page_url": "https://qualifiedigital.com/services/",
+      "summary": "No noindex directive in meta robots or X-Robots-Tag.",
+      "snippet": null,
+      "data": {},
+      "weight": 3
+    },
+    {
+      "id": "p2.seo.open-graph",
+      "dimension": "seo",
+      "check": "open-graph",
+      "status": "fail",
+      "page_url": "https://qualifiedigital.com/services/",
+      "summary": "Missing Open Graph tags: og:title, og:description, og:image.",
+      "snippet": null,
+      "data": {
+        "missing": [
+          "og:title",
+          "og:description",
+          "og:image"
+        ]
+      },
+      "weight": 1
+    },
+    {
+      "id": "p2.seo.structured-data",
+      "dimension": "seo",
+      "check": "structured-data",
+      "status": "warn",
+      "page_url": "https://qualifiedigital.com/services/",
+      "summary": "No JSON-LD structured data in the HTML.",
+      "snippet": null,
+      "data": {},
+      "weight": 1
+    },
+    {
+      "id": "p2.a11y.lang",
+      "dimension": "accessibility",
+      "check": "lang",
+      "status": "fail",
+      "page_url": "https://qualifiedigital.com/services/",
+      "summary": "<html> has no lang attribute.",
+      "snippet": null,
+      "data": {},
+      "weight": 2
+    },
+    {
+      "id": "p2.a11y.image-alt",
+      "dimension": "accessibility",
+      "check": "image-alt",
+      "status": "fail",
+      "page_url": "https://qualifiedigital.com/services/",
+      "summary": "3 of 55 images have no alt attribute.",
+      "snippet": "<img src=\"https://cdn.sanity.io/images/wj8ukq8i/production/cdadaa82baf4fe8404cb46591f4728351f7f4d92-1600x1600.png\"/>\n<img src=\"https://cdn.sanity.io/images/wj8ukq8i/production/a8f848488bdbe56aa7406f586715629e69c68cf5-1600x1600.png\"/>\n<img src=\"https://cdn.sanity.io/images/wj8ukq8i/production/c8dea733d20f8d814e25ab3c07a48f9abfe4a2c3-1600x1600.jpg\"/>",
+      "data": {
+        "images": 55,
+        "missing_alt": 3
+      },
+      "weight": 3
+    },
+    {
+      "id": "p2.a11y.control-names",
+      "dimension": "accessibility",
+      "check": "control-names",
+      "status": "fail",
+      "page_url": "https://qualifiedigital.com/services/",
+      "summary": "1 links or buttons have no accessible name.",
+      "snippet": "<a class=\"global-header__logo\" href=\"/\"><svg fill=\"none\" viewbox=\"0 0 145 25\"> <path clip-rule=\"evenodd\" d=\"M15.977 8.90795L20.5791 13.4088C20.6401 12.9537 20.6731 12.4621 20.6731 11.929C20.6731 6.90723 17.1112 3.37841 12.1175 3.37841C7.12…",
+      "data": {
+        "count": 1
+      },
+      "weight": 3
+    },
+    {
+      "id": "p2.a11y.heading-order",
+      "dimension": "accessibility",
+      "check": "heading-order",
+      "status": "warn",
+      "page_url": "https://qualifiedigital.com/services/",
+      "summary": "Heading levels skip 1 time(s).",
+      "snippet": "h2 “Featured Work” -> h4 “A first-year care experience built around the memb”",
+      "data": {
+        "skips": 1
+      },
+      "weight": 1
+    },
+    {
+      "id": "p2.a11y.zoom",
+      "dimension": "accessibility",
+      "check": "zoom",
+      "status": "pass",
+      "page_url": "https://qualifiedigital.com/services/",
+      "summary": "Viewport is set and zoom is allowed.",
+      "snippet": "width=device-width",
+      "data": {},
+      "weight": 2
+    },
+    {
+      "id": "p2.a11y.link-text",
+      "dimension": "accessibility",
+      "check": "link-text",
+      "status": "warn",
+      "page_url": "https://qualifiedigital.com/services/",
+      "summary": "1 links use generic text that says nothing out of context.",
+      "snippet": "“Learn more” -> https://qualifiedigital.com/careers",
+      "data": {
+        "count": 1
+      },
+      "weight": 1
+    },
+    {
+      "id": "p2.perf.response-time",
+      "dimension": "performance",
+      "check": "response-time",
+      "status": "pass",
+      "page_url": "https://qualifiedigital.com/services/",
+      "summary": "HTML document arrived in 198 ms (single request from the audit server).",
+      "snippet": null,
+      "data": {
+        "elapsed_ms": 198.0,
+        "thresholds_ms": [
+          800,
+          1800
+        ]
+      },
+      "weight": 3
+    },
+    {
+      "id": "p2.perf.html-size",
+      "dimension": "performance",
+      "check": "html-size",
+      "status": "pass",
+      "page_url": "https://qualifiedigital.com/services/",
+      "summary": "HTML document is 49 KB uncompressed.",
+      "snippet": null,
+      "data": {
+        "html_kb": 48.8
+      },
+      "weight": 1
+    },
+    {
+      "id": "p2.perf.compression",
+      "dimension": "performance",
+      "check": "compression",
+      "status": "pass",
+      "page_url": "https://qualifiedigital.com/services/",
+      "summary": "HTML is served compressed (gzip).",
+      "snippet": "content-encoding: gzip",
+      "data": {},
+      "weight": 2
+    },
+    {
+      "id": "p2.perf.caching",
+      "dimension": "performance",
+      "check": "caching",
+      "status": "pass",
+      "page_url": "https://qualifiedigital.com/services/",
+      "summary": "Cache-Control header is set on the document.",
+      "snippet": "cache-control: public,max-age=0,must-revalidate",
+      "data": {},
+      "weight": 1
+    },
+    {
+      "id": "p2.perf.blocking-scripts",
+      "dimension": "performance",
+      "check": "blocking-scripts",
+      "status": "warn",
+      "page_url": "https://qualifiedigital.com/services/",
+      "summary": "1 external scripts in <head> load without async or defer.",
+      "snippet": "https://consent.cookiebot.com/uc.js",
+      "data": {
+        "count": 1
+      },
+      "weight": 3
+    },
+    {
+      "id": "p2.perf.third-party-scripts",
+      "dimension": "performance",
+      "check": "third-party-scripts",
+      "status": "pass",
+      "page_url": "https://qualifiedigital.com/services/",
+      "summary": "5 scripts, 1 from other hosts, 0.5 KB inline.",
+      "snippet": "https://consent.cookiebot.com/uc.js",
+      "data": {
+        "scripts": 5,
+        "third_party": 1,
+        "inline_kb": 0.5
+      },
+      "weight": 2
+    },
+    {
+      "id": "p2.perf.image-dimensions",
+      "dimension": "performance",
+      "check": "image-dimensions",
+      "status": "fail",
+      "page_url": "https://qualifiedigital.com/services/",
+      "summary": "55 of 55 images lack width/height, which can cause layout shift while they load.",
+      "snippet": "<img alt=\"Arrow Small\" src=\"/images/icons/icon-arrow-small.svg\"/>\n<img alt=\"Close\" src=\"/images/icons/icon-close.svg\"/>\n<img alt=\"Pink lightbulb illustration representing CX strategy and customer insight.\" src=\"https://cdn.sanity.io/images/wj8ukq8i/production/ec7c11087bf068e5f8a0c858957be75255eff5c7-1000x1000.png\"/>\n<img alt=\"Grapefruit slices on a yellow background representing creative brand expression.\" src=\"https://cdn.sanity.io/images/wj8ukq8i/production/af8a98e9512ee663818c9b31182c3cc972624094-1000x1000.png\"/>",
+      "data": {
+        "images": 55,
+        "without_dimensions": 55
+      },
+      "weight": 2
+    },
+    {
+      "id": "p2.perf.lazy-images",
+      "dimension": "performance",
+      "check": "lazy-images",
+      "status": "fail",
+      "page_url": "https://qualifiedigital.com/services/",
+      "summary": "44 of 52 images after the first three do not use loading=\"lazy\".",
+      "snippet": "<img alt=\"Grapefruit slices on a yellow background representing creative brand expression.\" src=\"https://cdn.sanity.io/images/wj8ukq8i/production/af8a98e9512ee663818c9b31182c3cc972624094-1000x1000.png\"/>\n<img alt=\"Smiling person holding a red laptop representing data, AI, and smarter workflows.\" src=\"https://cdn.sanity.io/images/wj8ukq8i/production/6be2e18ec68d1a62a65af5c2346a88eab4b52639-1000x1000.png\"/>\n<img alt=\"Yellow darts arranged on a bright background representing technology systems that support the experience.\" src=\"https://cdn.sanity.io/images/wj8ukq8i/production/5141cc02a037675a80235875cc71a774908c30f9-1000x1000.png\"/>\n<img alt=\"Pencils increasing in height representing marketing automation and connected customer journeys.\" src=\"https://cdn.sanity.io/images/wj8ukq8i/production/b0ede7084af57d7398ac3c983b805fbfa7e3cfb6-1000x1000.png\"/>",
+      "data": {
+        "candidates": 52,
+        "not_lazy": 44
+      },
+      "weight": 1
+    },
+    {
+      "id": "p2.content.word-count",
+      "dimension": "content",
+      "check": "word-count",
+      "status": "pass",
+      "page_url": "https://qualifiedigital.com/services/",
+      "summary": "915 words of visible text.",
+      "snippet": null,
+      "data": {
+        "words": 915
+      },
+      "weight": 0
+    },
+    {
+      "id": "p2.content.outline",
+      "dimension": "content",
+      "check": "outline",
+      "status": "info",
+      "page_url": "https://qualifiedigital.com/services/",
+      "summary": "Heading outline (20 headings).",
+      "snippet": "    h3: \n  h2: Where connection becomes experience.\n    h3: \n      h4: Start with what people need.\n      h4: Give the experience a point of view.\n      h4: Turn intelligence into action.\n      h4: Build the systems that carry the experience.\n      h4: Make every moment more connected.\n      h4: Make great work easier to repeat.\n    h3: Products\n  h2: Featured Work\n      h4: A first-year care experience built around the member\n      h4: Healthcare that works for every community\n      h4: Bringing content and compliance together\n      h4: A virtually unstoppable Social Innovation Forum\n      h4: Website + Pipeline, made to order\n      h4: A website as legendary as their brand\n      h4: Deep Adobe experience. Practical enterprise delivery.\n      h4: Co-creating experience and impact with Brands we love.\n    h3: We're more than a bunch of QDees",
+      "data": {},
+      "weight": 0
+    },
+    {
+      "id": "p2.content.calls-to-action",
+      "dimension": "content",
+      "check": "calls-to-action",
+      "status": "info",
+      "page_url": "https://qualifiedigital.com/services/",
+      "summary": "1 distinct call-to-action labels.",
+      "snippet": "Contact",
+      "data": {
+        "labels": [
+          "Contact"
+        ]
+      },
+      "weight": 0
+    },
+    {
+      "id": "p2.content.page-text",
+      "dimension": "content",
+      "check": "page-text",
+      "status": "info",
+      "page_url": "https://qualifiedigital.com/services/",
+      "summary": "First 6000 characters of visible text, in source order.",
+      "snippet": "Services | Qualified Digital Services Products Work Insights Careers Contact I'm lost We're hiring! Learn more Our Services Where connection becomes experience. We bring strategy, creative, data, AI, technology, marketing automation, and work management together to help brands create digital experiences people can understand, trust, and use. Strategy Start with what people need. Great experiences start with understanding what people need, how they behave, what the business is trying to achieve, and where opportunity lives. We define the end-to-end journey, from awareness to loyalty, so teams can make smarter decisions before building. Through research, journey mapping, service design, UX, content strategy, personalization, testing, and measurement, we turn insight into direction . Capabilities Research & insights Personalization Strategy & Behavioral Segmentation Modelin g Customer journey mapping Service design Product, Experience & UX strategy Information architecture & taxonomy Content strategy & copywriting SEO, GEO & AI search strategy Measurement, Concept testing & experimentation planning Customer and business alignment Creative Give the experience a point of view. Every interaction is a brand moment: the interface, message, form, follow-up, and the moment someone knows what to do next. We shape voice, visuals, content, and design systems so brands show up with clarity and character. Through brand strategy, product design, campaigns, content, AI-supported exploration, and experiential creative, we turn ideas into experiences people understand. Capabilties Brand strategy & identity Digital experience design Product design Design systems Creative campaigns & content AI-supported creative exploration Experiential & spatial creative Data & AI Turn intelligence into action. Data creates value when it helps teams make better decisions. AI creates value when it makes work clearer, faster, and easier to act on. We connect data strategy, architecture, automation, analytics, and AI so intelligence can show up where it matters. Through readiness planning, workflow automation, predictive modeling, reporting, testing, optimization, and governance, we turn signals into action. Capabilities Data strategy AI strategy & readiness Data architecture Customer data platforms Workflow automation AI orchestration Predictive analytics Reporting & analysis Testing & optimization Privacy & governance s Technology Build the systems that carry the experience. A better experience needs a strong foundation: platforms, integrations, components, content models, QA, and infrastructure that can grow with the business. We design and build technology systems that connect content, data, platforms, and teams. Through experience management, enterprise DAM, integrations, migrations, automation, and testing, we help digital experiences run smoothly and scale with confidence. Capabilities Adobe Experience Manager Sites (AEM) and Enterprise Experience Management (CMS) Adobe Experience Manager Assets (AEM) and Enterprise Digital Asset Management (DAM) Component systems Front-end development Platform integrations Solution assessments Solution migrations QA automation Technical documentation Marketing Automation Make every moment more connected. Customer experience continues through messages, handoffs, sales alignment, personalization, and the follow-ups that make a brand feel present and useful. We connect lifecycle strategy, data, channels, campaign assets, CRM, and measurement so teams can respond with more context. Through segmentation, journey orchestration, lead scoring, ABM, and campaign execution, we help customer relationships keep moving. Capabilities Lifecycle strategy Journey orchestration CDP activation Segmentation Email, SMS, and landing pages Lead scoring CRM alignment Account-based marketing Campaign measurement Marketing and sales alignment Work Management Make great work easier to repeat. The best customer experiences are shaped by the teams, processes, platforms, and decisions behind them. We help organizations design clearer ways of working across intake, prioritization, governance, training, and delivery. Through process optimization, platform configuration, change management, and operating models, we make better work easier to run, measure, and improve. Capabilities Workflow design Operating models Intake and prioritization Platform configuration Governance Change management Training Process optimization Workfront and work management strategy More momentum, built in. Products Some experience challenges move faster when the right tools, frameworks, and accelerators are already in place. Our products help enterprise teams connect platforms, reduce rework, support compliance, and get more value from the systems they already use. View our Products & Accelerators Featured Work Shaping the future of how brands work. A first-year care experience built around the member Making healthcare onboarding clearer from day one. Read the Case Study Healthcare that works for every community Connecting care across services, stories, and 1,000+ locations. Read the Case Study Bringing content and compliance together Streamlining MLR workflows across enterprise content systems. Read the Case Study A virtually unstoppable Social Innovation Forum Bringing a flagship event online with interaction and measurable engagement. Read the Case Study Website + Pipeline, made to order Turning a website redesign into a demand-generation engine. Read the Case Study A website as legendary as their brand Making complex products easier to search, navigate, and discover. Read the Case Study View all work Drag Me Deep Adobe experience. Practical enterprise delivery. Adobe gives enterprise teams powerful tools. We help make them work inside the business. We connect strategy, content, data, journeys, personalization, and experience delivery across the Adobe ecosystem, helping teams get more value from the platforms they already have and more con",
+      "data": {},
+      "weight": 0
+    },
+    {
+      "id": "p3.seo.title",
+      "dimension": "seo",
+      "check": "title",
+      "status": "pass",
+      "page_url": "https://qualifiedigital.com/products/",
+      "summary": "<title> is 32 characters.",
+      "snippet": "Our Products | Qualified Digital",
+      "data": {
+        "length": 32,
+        "recommended": [
+          15,
+          60
+        ]
+      },
+      "weight": 3
+    },
+    {
+      "id": "p3.seo.meta-description",
+      "dimension": "seo",
+      "check": "meta-description",
+      "status": "fail",
+      "page_url": "https://qualifiedigital.com/products/",
+      "summary": "No meta description found.",
+      "snippet": null,
+      "data": {},
+      "weight": 2
+    },
+    {
+      "id": "p3.seo.h1",
+      "dimension": "seo",
+      "check": "h1",
+      "status": "fail",
+      "page_url": "https://qualifiedigital.com/products/",
+      "summary": "No <h1> on the page.",
+      "snippet": null,
+      "data": {},
+      "weight": 2
+    },
+    {
+      "id": "p3.seo.canonical",
+      "dimension": "seo",
+      "check": "canonical",
+      "status": "warn",
+      "page_url": "https://qualifiedigital.com/products/",
+      "summary": "No <link rel=\"canonical\">.",
+      "snippet": null,
+      "data": {},
+      "weight": 1
+    },
+    {
+      "id": "p3.seo.indexable",
+      "dimension": "seo",
+      "check": "indexable",
+      "status": "pass",
+      "page_url": "https://qualifiedigital.com/products/",
+      "summary": "No noindex directive in meta robots or X-Robots-Tag.",
+      "snippet": null,
+      "data": {},
+      "weight": 3
+    },
+    {
+      "id": "p3.seo.open-graph",
+      "dimension": "seo",
+      "check": "open-graph",
+      "status": "fail",
+      "page_url": "https://qualifiedigital.com/products/",
+      "summary": "Missing Open Graph tags: og:title, og:description, og:image.",
+      "snippet": null,
+      "data": {
+        "missing": [
+          "og:title",
+          "og:description",
+          "og:image"
+        ]
+      },
+      "weight": 1
+    },
+    {
+      "id": "p3.seo.structured-data",
+      "dimension": "seo",
+      "check": "structured-data",
+      "status": "warn",
+      "page_url": "https://qualifiedigital.com/products/",
+      "summary": "No JSON-LD structured data in the HTML.",
+      "snippet": null,
+      "data": {},
+      "weight": 1
+    },
+    {
+      "id": "p3.a11y.lang",
+      "dimension": "accessibility",
+      "check": "lang",
+      "status": "fail",
+      "page_url": "https://qualifiedigital.com/products/",
+      "summary": "<html> has no lang attribute.",
+      "snippet": null,
+      "data": {},
+      "weight": 2
+    },
+    {
+      "id": "p3.a11y.image-alt",
+      "dimension": "accessibility",
+      "check": "image-alt",
+      "status": "fail",
+      "page_url": "https://qualifiedigital.com/products/",
+      "summary": "3 of 49 images have no alt attribute.",
+      "snippet": "<img src=\"https://cdn.sanity.io/images/wj8ukq8i/production/cdadaa82baf4fe8404cb46591f4728351f7f4d92-1600x1600.png\"/>\n<img src=\"https://cdn.sanity.io/images/wj8ukq8i/production/a8f848488bdbe56aa7406f586715629e69c68cf5-1600x1600.png\"/>\n<img src=\"https://cdn.sanity.io/images/wj8ukq8i/production/c8dea733d20f8d814e25ab3c07a48f9abfe4a2c3-1600x1600.jpg\"/>",
+      "data": {
+        "images": 49,
+        "missing_alt": 3
+      },
+      "weight": 3
+    },
+    {
+      "id": "p3.a11y.control-names",
+      "dimension": "accessibility",
+      "check": "control-names",
+      "status": "fail",
+      "page_url": "https://qualifiedigital.com/products/",
+      "summary": "1 links or buttons have no accessible name.",
+      "snippet": "<a class=\"global-header__logo\" href=\"/\"><svg fill=\"none\" viewbox=\"0 0 145 25\"> <path clip-rule=\"evenodd\" d=\"M15.977 8.90795L20.5791 13.4088C20.6401 12.9537 20.6731 12.4621 20.6731 11.929C20.6731 6.90723 17.1112 3.37841 12.1175 3.37841C7.12…",
+      "data": {
+        "count": 1
+      },
+      "weight": 3
+    },
+    {
+      "id": "p3.a11y.heading-order",
+      "dimension": "accessibility",
+      "check": "heading-order",
+      "status": "warn",
+      "page_url": "https://qualifiedigital.com/products/",
+      "summary": "Heading levels skip 1 time(s).",
+      "snippet": "h2 “Featured Work” -> h4 “A first-year care experience built around the memb”",
+      "data": {
+        "skips": 1
+      },
+      "weight": 1
+    },
+    {
+      "id": "p3.a11y.zoom",
+      "dimension": "accessibility",
+      "check": "zoom",
+      "status": "pass",
+      "page_url": "https://qualifiedigital.com/products/",
+      "summary": "Viewport is set and zoom is allowed.",
+      "snippet": "width=device-width",
+      "data": {},
+      "weight": 2
+    },
+    {
+      "id": "p3.a11y.link-text",
+      "dimension": "accessibility",
+      "check": "link-text",
+      "status": "warn",
+      "page_url": "https://qualifiedigital.com/products/",
+      "summary": "1 links use generic text that says nothing out of context.",
+      "snippet": "“Learn more” -> https://qualifiedigital.com/careers",
+      "data": {
+        "count": 1
+      },
+      "weight": 1
+    },
+    {
+      "id": "p3.perf.response-time",
+      "dimension": "performance",
+      "check": "response-time",
+      "status": "pass",
+      "page_url": "https://qualifiedigital.com/products/",
+      "summary": "HTML document arrived in 299 ms (single request from the audit server).",
+      "snippet": null,
+      "data": {
+        "elapsed_ms": 299.0,
+        "thresholds_ms": [
+          800,
+          1800
+        ]
+      },
+      "weight": 3
+    },
+    {
+      "id": "p3.perf.html-size",
+      "dimension": "performance",
+      "check": "html-size",
+      "status": "pass",
+      "page_url": "https://qualifiedigital.com/products/",
+      "summary": "HTML document is 33 KB uncompressed.",
+      "snippet": null,
+      "data": {
+        "html_kb": 32.5
+      },
+      "weight": 1
+    },
+    {
+      "id": "p3.perf.compression",
+      "dimension": "performance",
+      "check": "compression",
+      "status": "pass",
+      "page_url": "https://qualifiedigital.com/products/",
+      "summary": "HTML is served compressed (gzip).",
+      "snippet": "content-encoding: gzip",
+      "data": {},
+      "weight": 2
+    },
+    {
+      "id": "p3.perf.caching",
+      "dimension": "performance",
+      "check": "caching",
+      "status": "pass",
+      "page_url": "https://qualifiedigital.com/products/",
+      "summary": "Cache-Control header is set on the document.",
+      "snippet": "cache-control: public,max-age=0,must-revalidate",
+      "data": {},
+      "weight": 1
+    },
+    {
+      "id": "p3.perf.blocking-scripts",
+      "dimension": "performance",
+      "check": "blocking-scripts",
+      "status": "warn",
+      "page_url": "https://qualifiedigital.com/products/",
+      "summary": "1 external scripts in <head> load without async or defer.",
+      "snippet": "https://consent.cookiebot.com/uc.js",
+      "data": {
+        "count": 1
+      },
+      "weight": 3
+    },
+    {
+      "id": "p3.perf.third-party-scripts",
+      "dimension": "performance",
+      "check": "third-party-scripts",
+      "status": "pass",
+      "page_url": "https://qualifiedigital.com/products/",
+      "summary": "5 scripts, 1 from other hosts, 0.5 KB inline.",
+      "snippet": "https://consent.cookiebot.com/uc.js",
+      "data": {
+        "scripts": 5,
+        "third_party": 1,
+        "inline_kb": 0.5
+      },
+      "weight": 2
+    },
+    {
+      "id": "p3.perf.image-dimensions",
+      "dimension": "performance",
+      "check": "image-dimensions",
+      "status": "fail",
+      "page_url": "https://qualifiedigital.com/products/",
+      "summary": "49 of 49 images lack width/height, which can cause layout shift while they load.",
+      "snippet": "<img alt=\"Arrow Small\" src=\"/images/icons/icon-arrow-small.svg\"/>\n<img alt=\"Close\" src=\"/images/icons/icon-close.svg\"/>\n<img alt=\"Two people working on a laptop with platform and content workflow graphics representing XpConnect.\" src=\"https://cdn.sanity.io/images/wj8ukq8i/production/133753594aefe399e2ee5dded14b74a3dcf67896-1397x1020.png\"/>\n<img alt=\"PDF document and website interface graphics representing XpGenerator turning Adobe content into PDFs.\" src=\"https://cdn.sanity.io/images/wj8ukq8i/production/19a7bb64e9f2da9c3c9139542c95c6f8d293e78d-1532x1316.png\"/>",
+      "data": {
+        "images": 49,
+        "without_dimensions": 49
+      },
+      "weight": 2
+    },
+    {
+      "id": "p3.perf.lazy-images",
+      "dimension": "performance",
+      "check": "lazy-images",
+      "status": "fail",
+      "page_url": "https://qualifiedigital.com/products/",
+      "summary": "38 of 46 images after the first three do not use loading=\"lazy\".",
+      "snippet": "<img alt=\"PDF document and website interface graphics representing XpGenerator turning Adobe content into PDFs.\" src=\"https://cdn.sanity.io/images/wj8ukq8i/production/19a7bb64e9f2da9c3c9139542c95c6f8d293e78d-1532x1316.png\"/>\n<img alt=\"Hand holding a smartphone showing a personalized healthcare care experience.\" src=\"https://cdn.sanity.io/images/wj8ukq8i/production/eaed2f5c3a49722c75b3aa174b0b0f843dd705f9-2000x2000.jpg\"/>\n<img alt=\"Person using a laptop showing the CommonSpirit Health website and appointment request experience.\" src=\"https://cdn.sanity.io/images/wj8ukq8i/production/b07399ef7500d37d84c1a9b4d0707312e12d3690-2000x2000.jpg\"/>\n<img alt=\"Diagram of the XpConnect Platform connecting Veeva, Adobe Experience Manager, approved assets, metadata, and approval workflows.\" src=\"https://cdn.sanity.io/images/wj8ukq8i/production/1beba9a0d24e8ff72dc776f19c80fb2aa5edc9f9-2000…",
+      "data": {
+        "candidates": 46,
+        "not_lazy": 38
+      },
+      "weight": 1
+    },
+    {
+      "id": "p3.content.word-count",
+      "dimension": "content",
+      "check": "word-count",
+      "status": "pass",
+      "page_url": "https://qualifiedigital.com/products/",
+      "summary": "295 words of visible text.",
+      "snippet": null,
+      "data": {
+        "words": 295
+      },
+      "weight": 0
+    },
+    {
+      "id": "p3.content.outline",
+      "dimension": "content",
+      "check": "outline",
+      "status": "info",
+      "page_url": "https://qualifiedigital.com/products/",
+      "summary": "Heading outline (12 headings).",
+      "snippet": "  h2: Products\n    h3: XpConnect®\n    h3: XpGenerator®\n  h2: Featured Work\n      h4: A first-year care experience built around the member\n      h4: Healthcare that works for every community\n      h4: Bringing content and compliance together\n      h4: A virtually unstoppable Social Innovation Forum\n      h4: Website + Pipeline, made to order\n      h4: A website as legendary as their brand\n      h4: Co-creating experience and impact with Brands we love.\n    h3: We're more than a bunch of QDees",
+      "data": {},
+      "weight": 0
+    },
+    {
+      "id": "p3.content.calls-to-action",
+      "dimension": "content",
+      "check": "calls-to-action",
+      "status": "info",
+      "page_url": "https://qualifiedigital.com/products/",
+      "summary": "1 distinct call-to-action labels.",
+      "snippet": "Contact",
+      "data": {
+        "labels": [
+          "Contact"
+        ]
+      },
+      "weight": 0
+    },
+    {
+      "id": "p3.content.page-text",
+      "dimension": "content",
+      "check": "page-text",
+      "status": "info",
+      "page_url": "https://qualifiedigital.com/products/",
+      "summary": "All 1899 characters of visible text, in source order.",
+      "snippet": "Our Products | Qualified Digital Services Products Work Insights Careers Contact I'm lost We're hiring! Learn more Products Our products are built to solve real problems, speed up complex work, and scale across teams and systems. XpConnect® XpConnect® helps teams structure, manage, and publish content across platforms with less chaos and more control. Explore XPConnect XpGenerator® XpGenerator® turns Adobe content (web pages, IVA's, emails, banner ads, etc.) into ready-to-go, compliant PDFs in just a few clicks. Explore XpGenerator® Featured Work Shaping the future of how brands work. A first-year care experience built around the member Making healthcare onboarding clearer from day one. Read the Case Study Healthcare that works for every community Connecting care across services, stories, and 1,000+ locations. Read the Case Study Bringing content and compliance together Streamlining MLR workflows across enterprise content systems. Read the Case Study A virtually unstoppable Social Innovation Forum Bringing a flagship event online with interaction and measurable engagement. Read the Case Study Website + Pipeline, made to order Turning a website redesign into a demand-generation engine. Read the Case Study A website as legendary as their brand Making complex products easier to search, navigate, and discover. Read the Case Study View all work Drag Me Co-creating experience and impact with Brands we love. We're more than a bunch of QDees Careers at QD 🚀 Katie Chief Experience Officer 📊 Kevin SVP, Data Strategy 👋 Kevin SVP, Technology ⚾ Jaqi Founder & CEO ☀️ Joy Chief Growth Officer 🎉 Allision SVP, Marketing Automation ✌🏾 Jonelle Chief Creative Officer 🖖🏽 Kate Chief Client Officer We are out to connect great brands with healthy solutions... and you're invited. Connect © 2026 Qualified Digital. All Rights Reserved. | Privacy Policy | Cookie Policy Connect 👍🏿 👈🏻 ✌️ 💡 ✨ 👋🏾 🎙",
+      "data": {},
+      "weight": 0
+    },
+    {
+      "id": "psi.perf.score",
+      "dimension": "performance",
+      "check": "pagespeed:score",
+      "status": "warn",
+      "page_url": "https://qualifiedigital.com/",
+      "summary": "Lighthouse performance score: 77/100 (Google PageSpeed, mobile lab run).",
+      "snippet": null,
+      "data": {
+        "score": 77
+      },
+      "weight": 0
+    },
+    {
+      "id": "psi.a11y.score",
+      "dimension": "accessibility",
+      "check": "pagespeed:score",
+      "status": "warn",
+      "page_url": "https://qualifiedigital.com/",
+      "summary": "Lighthouse accessibility score: 83/100 (Google PageSpeed, mobile lab run).",
+      "snippet": null,
+      "data": {
+        "score": 83
+      },
+      "weight": 0
+    },
+    {
+      "id": "psi.seo.score",
+      "dimension": "seo",
+      "check": "pagespeed:score",
+      "status": "warn",
+      "page_url": "https://qualifiedigital.com/",
+      "summary": "Lighthouse seo score: 82/100 (Google PageSpeed, mobile lab run).",
+      "snippet": null,
+      "data": {
+        "score": 82
+      },
+      "weight": 0
+    },
+    {
+      "id": "psi.perf.lcp",
+      "dimension": "performance",
+      "check": "pagespeed:lcp",
+      "status": "fail",
+      "page_url": "https://qualifiedigital.com/",
+      "summary": "Largest Contentful Paint: 4.7 s (Lighthouse lab run, emulated mobile).",
+      "snippet": null,
+      "data": {
+        "value": 4656.825,
+        "unit": "millisecond"
+      },
+      "weight": 0
+    },
+    {
+      "id": "psi.perf.cls",
+      "dimension": "performance",
+      "check": "pagespeed:cls",
+      "status": "pass",
+      "page_url": "https://qualifiedigital.com/",
+      "summary": "Cumulative Layout Shift: 0 (Lighthouse lab run, emulated mobile).",
+      "snippet": null,
+      "data": {
+        "value": 0,
+        "unit": "unitless"
+      },
+      "weight": 0
+    },
+    {
+      "id": "psi.perf.tbt",
+      "dimension": "performance",
+      "check": "pagespeed:tbt",
+      "status": "pass",
+      "page_url": "https://qualifiedigital.com/",
+      "summary": "Total Blocking Time: 0 ms (Lighthouse lab run, emulated mobile).",
+      "snippet": null,
+      "data": {
+        "value": 0,
+        "unit": "millisecond"
+      },
+      "weight": 0
+    },
+    {
+      "id": "psi.perf.fcp",
+      "dimension": "performance",
+      "check": "pagespeed:fcp",
+      "status": "warn",
+      "page_url": "https://qualifiedigital.com/",
+      "summary": "First Contentful Paint: 2.3 s (Lighthouse lab run, emulated mobile).",
+      "snippet": null,
+      "data": {
+        "value": 2276.076,
+        "unit": "millisecond"
+      },
+      "weight": 0
+    },
+    {
+      "id": "psi.perf.speed-index",
+      "dimension": "performance",
+      "check": "pagespeed:speed-index",
+      "status": "warn",
+      "page_url": "https://qualifiedigital.com/",
+      "summary": "Speed Index: 5.3 s (Lighthouse lab run, emulated mobile).",
+      "snippet": null,
+      "data": {
+        "value": 5323.577,
+        "unit": "millisecond"
+      },
+      "weight": 0
+    },
+    {
+      "id": "psi.perf.field-data",
+      "dimension": "performance",
+      "check": "pagespeed:field-data",
+      "status": "info",
+      "page_url": "https://qualifiedigital.com/",
+      "summary": "Google has no real-user (Chrome UX Report) data for this URL; only lab numbers exist.",
+      "snippet": null,
+      "data": {},
+      "weight": 0
+    },
+    {
+      "id": "psi.perf.cache-insight",
+      "dimension": "performance",
+      "check": "pagespeed:cache-insight",
+      "status": "fail",
+      "page_url": "https://qualifiedigital.com/",
+      "summary": "Lighthouse: Use efficient cache lifetimes (Est savings of 36 KiB).",
+      "snippet": "https://consent.cookiebot.com/uc.js\nhttps://consentcdn.cookiebot.com/consentconfig/79bdc67f-a26a-40e9-823f-61795aa4e048/qualifiedigital.com/configuration.js\nhttps://p.typekit.net/p.css?s=1&k=kah1zkz&ht=tk&f=137.139.169.173.175.5474.25136&a=226268980&app=typekit&e=css",
+      "data": {
+        "score": 0
+      },
+      "weight": 0
+    },
+    {
+      "id": "psi.perf.font-display-insight",
+      "dimension": "performance",
+      "check": "pagespeed:font-display-insight",
+      "status": "fail",
+      "page_url": "https://qualifiedigital.com/",
+      "summary": "Lighthouse: Font display (Est savings of 30 ms).",
+      "snippet": "https://use.typekit.net/af/5be242/00000000000000007735e603/31/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n7&v=3\nhttps://use.typekit.net/af/d7ff92/00000000000000007735e609/31/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n4&v=3\nhttps://use.typekit.net/af/e37e5a/00000000000000007735e60d/31/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n6&v=3",
+      "data": {
+        "score": 0
+      },
+      "weight": 0
+    },
+    {
+      "id": "psi.perf.image-delivery-insight",
+      "dimension": "performance",
+      "check": "pagespeed:image-delivery-insight",
+      "status": "fail",
+      "page_url": "https://qualifiedigital.com/",
+      "summary": "Lighthouse: Improve image delivery (Est savings of 7,161 KiB).",
+      "snippet": "<img src=\"https://cdn.sanity.io/images/wj8ukq8i/production/cdadaa82baf4fe8404cb46591…\">\n<img src=\"https://cdn.sanity.io/images/wj8ukq8i/production/a8f848488bdbe56aa7406f586…\">\n<img alt=\"\" src=\"https://cdn.sanity.io/images/wj8ukq8i/production/568731a9d1047475b6c4a8dfb…\">",
+      "data": {
+        "score": 0
+      },
+      "weight": 0
+    },
+    {
+      "id": "psi.perf.render-blocking-insight",
+      "dimension": "performance",
+      "check": "pagespeed:render-blocking-insight",
+      "status": "fail",
+      "page_url": "https://qualifiedigital.com/",
+      "summary": "Lighthouse: Render-blocking requests (Est savings of 1,510 ms).",
+      "snippet": "https://use.typekit.net/kah1zkz.css\nhttps://qualifiedigital.com/_astro/Layout.SFXIwop0.css\nhttps://p.typekit.net/p.css?s=1&k=kah1zkz&ht=tk&f=137.139.169.173.175.5474.25136&a=226268980&app=typekit&e=css",
+      "data": {
+        "score": 0
+      },
+      "weight": 0
+    },
+    {
+      "id": "psi.perf.unused-css-rules",
+      "dimension": "performance",
+      "check": "pagespeed:unused-css-rules",
+      "status": "warn",
+      "page_url": "https://qualifiedigital.com/",
+      "summary": "Lighthouse: Reduce unused CSS (Est savings of 32 KiB).",
+      "snippet": ".CybotCookiebotHidden { display: none !important; } …\nhttps://qualifiedigital.com/_astro/Layout.SFXIwop0.css",
+      "data": {
+        "score": 0.5
+      },
+      "weight": 0
+    },
+    {
+      "id": "psi.a11y.image-alt",
+      "dimension": "accessibility",
+      "check": "pagespeed:image-alt",
+      "status": "fail",
+      "page_url": "https://qualifiedigital.com/",
+      "summary": "Lighthouse: Image elements do not have `[alt]` attributes.",
+      "snippet": "<img loading=\"lazy\">\n<img loading=\"lazy\">\n<img loading=\"lazy\">",
+      "data": {
+        "score": 0
+      },
+      "weight": 0
+    },
+    {
+      "id": "psi.a11y.color-contrast",
+      "dimension": "accessibility",
+      "check": "pagespeed:color-contrast",
+      "status": "fail",
+      "page_url": "https://qualifiedigital.com/",
+      "summary": "Lighthouse: Background and foreground colors do not have a sufficient contrast ratio.",
+      "snippet": "<span>\n<span>",
+      "data": {
+        "score": 0
+      },
+      "weight": 0
+    },
+    {
+      "id": "psi.a11y.link-name",
+      "dimension": "accessibility",
+      "check": "pagespeed:link-name",
+      "status": "fail",
+      "page_url": "https://qualifiedigital.com/",
+      "summary": "Lighthouse: Links do not have a discernible name.",
+      "snippet": "<a class=\"global-header__logo\" href=\"/\">",
+      "data": {
+        "score": 0
+      },
+      "weight": 0
+    },
+    {
+      "id": "psi.a11y.target-size",
+      "dimension": "accessibility",
+      "check": "pagespeed:target-size",
+      "status": "fail",
+      "page_url": "https://qualifiedigital.com/",
+      "summary": "Lighthouse: Touch targets do not have sufficient size or spacing.",
+      "snippet": "<button class=\"announcement-banner-close\">",
+      "data": {
+        "score": 0
+      },
+      "weight": 0
+    },
+    {
+      "id": "psi.a11y.heading-order",
+      "dimension": "accessibility",
+      "check": "pagespeed:heading-order",
+      "status": "fail",
+      "page_url": "https://qualifiedigital.com/",
+      "summary": "Lighthouse: Heading elements are not in a sequentially-descending order.",
+      "snippet": "<h4 class=\"card__heading\">",
+      "data": {
+        "score": 0
+      },
+      "weight": 0
+    },
+    {
+      "id": "psi.seo.meta-description",
+      "dimension": "seo",
+      "check": "pagespeed:meta-description",
+      "status": "fail",
+      "page_url": "https://qualifiedigital.com/",
+      "summary": "Lighthouse: Document does not have a meta description.",
+      "snippet": null,
+      "data": {
+        "score": 0
+      },
+      "weight": 0
+    },
+    {
+      "id": "psi.seo.image-alt",
+      "dimension": "seo",
+      "check": "pagespeed:image-alt",
+      "status": "fail",
+      "page_url": "https://qualifiedigital.com/",
+      "summary": "Lighthouse: Image elements do not have `[alt]` attributes.",
+      "snippet": "<img loading=\"lazy\">\n<img loading=\"lazy\">\n<img loading=\"lazy\">",
+      "data": {
+        "score": 0
+      },
+      "weight": 0
+    }
+  ],
+  "findings": [
+    {
+      "title": "No meta description on the home, Services or Products pages",
+      "severity": "high",
+      "basis": "observed",
+      "evidence_ids": [
+        "p1.seo.meta-description",
+        "p2.seo.meta-description",
+        "p3.seo.meta-description",
+        "psi.seo.meta-description"
+      ],
+      "quote": null,
+      "observation": "The HTML check found no meta description on /, /services/ or /products/. Lighthouse independently reported 'Document does not have a meta description' for the home page, so the two sources agree.",
+      "impact": "Without a description, search engines build the result snippet from whatever page text they choose. For an agency that needs prospects to click through to its capabilities and get in touch, this leaves the pitch in search results to chance.",
+      "recommendation": "Add a unique <meta name=\"description\"> in the <head> of each page, about 120-155 characters. For example, on /services/: <meta name=\"description\" content=\"Customer experience consulting and technology services for enterprise brands. See our capabilities and healthcare case studies, then talk to our team.\">. Write equivalent copy for / and /products/.",
+      "verification": "Re-run the audit: p1.seo.meta-description, p2.seo.meta-description and p3.seo.meta-description should pass, and psi.seo.meta-description should score 1.",
+      "effort": "low",
+      "confidence": 0.9,
+      "id": "F1",
+      "dimension": "seo"
+    },
+    {
+      "title": "No <h1> on the home, Services or Products pages",
+      "severity": "high",
+      "basis": "observed",
+      "evidence_ids": [
+        "p1.seo.h1",
+        "p2.seo.h1",
+        "p3.seo.h1"
+      ],
+      "quote": null,
+      "observation": "The server HTML of /, /services/ and /products/ contains no <h1> element.",
+      "impact": "The main heading is a clear signal of what each page is about. Without it, search engines have less to go on for the topics a prospective client would search for, such as customer experience services or the two software products.",
+      "recommendation": "Add one <h1> per page that states its topic. For example: / -> <h1>Customer experience consulting and technology for enterprise brands</h1>; /services/ -> <h1>Customer experience services</h1>; /products/ -> <h1>Our software products</h1>. If a visual heading already exists, a guess is that it uses a <div> or <h2> and should be changed to <h1>. If it is injected by JavaScript, render it in the server HTML.",
+      "verification": "Re-run the audit: p1.seo.h1, p2.seo.h1 and p3.seo.h1 should each report exactly one <h1>.",
+      "effort": "low",
+      "confidence": 0.85,
+      "id": "F2",
+      "dimension": "seo"
+    },
+    {
+      "title": "Open Graph tags missing on all three pages",
+      "severity": "medium",
+      "basis": "observed",
+      "evidence_ids": [
+        "p1.seo.open-graph",
+        "p2.seo.open-graph",
+        "p3.seo.open-graph"
+      ],
+      "quote": null,
+      "observation": "og:title, og:description and og:image are all missing on /, /services/ and /products/.",
+      "impact": "When a page is shared in a chat, on LinkedIn or by email, the platform has to guess the preview. A poor or empty preview weakens the first impression for the enterprise buyers and candidates who receive these links.",
+      "recommendation": "Add to the <head> of each page, with values specific to that page. For example, on /: <meta property=\"og:title\" content=\"Qualified Digital | Customer Experience Company\"> <meta property=\"og:description\" content=\"[same text as the meta description]\"> <meta property=\"og:image\" content=\"https://qualifiedigital.com/[1200x630 image path]\">. Add og:url and og:type too.",
+      "verification": "Re-run the audit: p1.seo.open-graph, p2.seo.open-graph and p3.seo.open-graph should pass. Also paste a URL into a link-preview debugger to see the card.",
+      "effort": "low",
+      "confidence": 0.9,
+      "id": "F3",
+      "dimension": "seo"
+    },
+    {
+      "title": "No canonical link on any of the three pages",
+      "severity": "medium",
+      "basis": "observed",
+      "evidence_ids": [
+        "p1.seo.canonical",
+        "p2.seo.canonical",
+        "p3.seo.canonical"
+      ],
+      "quote": null,
+      "observation": "None of /, /services/ or /products/ has a <link rel=\"canonical\">.",
+      "impact": "Without a canonical, URL variants such as tracking parameters, a trailing-slash difference or http/https may be treated as separate pages. This can split ranking signals. The evidence does not show that such duplicates exist, so this is a precaution.",
+      "recommendation": "Add a self-referencing canonical in each <head>. For example, on the home page: <link rel=\"canonical\" href=\"https://qualifiedigital.com/\">. On /services/ use href=\"https://qualifiedigital.com/services/\", and on /products/ use href=\"https://qualifiedigital.com/products/\".",
+      "verification": "Re-run the audit: p1.seo.canonical, p2.seo.canonical and p3.seo.canonical should pass.",
+      "effort": "low",
+      "confidence": 0.8,
+      "id": "F4",
+      "dimension": "seo"
+    },
+    {
+      "title": "Images on the home page lack alt attributes, and no structured data is present",
+      "severity": "medium",
+      "basis": "observed",
+      "evidence_ids": [
+        "psi.seo.image-alt",
+        "psi.seo.score",
+        "p1.seo.structured-data",
+        "p2.seo.structured-data",
+        "p3.seo.structured-data"
+      ],
+      "quote": null,
+      "observation": "Lighthouse reports that image elements on the home page have no [alt] attribute; the sample shows three <img loading=\"lazy\"> tags. The home page's Lighthouse SEO score is 82/100. The HTML check found no JSON-LD on any of the three pages.",
+      "impact": "Images without alt text give search engines no description of them, which hurts image search and accessibility. With no Organization markup, search engines have less explicit information about who the agency is, which matters for a brand that wants to be found by enterprise buyers and candidates.",
+      "recommendation": "Add descriptive alt text to each content image, for example alt=\"Clinician using a patient portal designed by Qualified Digital\", and use alt=\"\" for purely decorative images. Add JSON-LD in the home page <head>: <script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"name\":\"Qualified Digital\",\"url\":\"https://qualifiedigital.com/\"}</script>, and add the logo and social profile URLs.",
+      "verification": "Re-run the audit: psi.seo.image-alt should pass, the Lighthouse SEO score in psi.seo.score should rise, and p1.seo.structured-data should report JSON-LD found.",
+      "effort": "medium",
+      "confidence": 0.8,
+      "id": "F5",
+      "dimension": "seo"
+    },
+    {
+      "title": "Header logo link has no accessible name on all three pages checked",
+      "severity": "high",
+      "basis": "observed",
+      "evidence_ids": [
+        "p1.a11y.control-names",
+        "p2.a11y.control-names",
+        "p3.a11y.control-names",
+        "psi.a11y.link-name"
+      ],
+      "quote": "<a class=\"global-header__logo\" href=\"/\">",
+      "observation": "On the home, services and products pages, 1 link has no accessible name: the link with class global-header__logo, which contains only an SVG. Lighthouse also reports 'Links do not have a discernible name' for the same element on the home page.",
+      "impact": "Screen reader users hear an unlabelled link where the way back to the home page should be. For a site whose goal is to get prospective clients to browse capabilities and case studies and then make contact, this weakens orientation and navigation on every page.",
+      "recommendation": "In the shared header template, give the logo link a name, e.g. <a class=\"global-header__logo\" href=\"/\" aria-label=\"Qualifi Digital home\"> and add aria-hidden=\"true\" focusable=\"false\" to the <svg>. Alternatively put <title>Qualifi Digital</title> inside the SVG, or add visually hidden text.",
+      "verification": "Re-run the audit: p1.a11y.control-names, p2.a11y.control-names and p3.a11y.control-names should pass, and psi.a11y.link-name should no longer list the logo link.",
+      "effort": "low",
+      "confidence": 0.93,
+      "id": "F6",
+      "dimension": "accessibility"
+    },
+    {
+      "title": "<html> element has no lang attribute on all three pages checked",
+      "severity": "high",
+      "basis": "observed",
+      "evidence_ids": [
+        "p1.a11y.lang",
+        "p2.a11y.lang",
+        "p3.a11y.lang"
+      ],
+      "quote": null,
+      "observation": "The home, services and products pages all report that <html> has no lang attribute.",
+      "impact": "Screen readers can't reliably choose the correct pronunciation rules, so content such as case studies and service descriptions may be read aloud poorly. This affects the agency's enterprise and healthcare audience as well as job candidates who use assistive technology. It is a WCAG 3.1.1 (Language of Page) failure.",
+      "recommendation": "In the base layout template, change the opening tag to <html lang=\"en\"> (or the correct language or regional variant, such as en-US).",
+      "verification": "Re-run the audit: p1.a11y.lang, p2.a11y.lang and p3.a11y.lang should report pass.",
+      "effort": "low",
+      "confidence": 0.95,
+      "id": "F7",
+      "dimension": "accessibility"
+    },
+    {
+      "title": "Some images have no alt attribute on all three pages checked",
+      "severity": "medium",
+      "basis": "observed",
+      "evidence_ids": [
+        "p1.a11y.image-alt",
+        "p2.a11y.image-alt",
+        "p3.a11y.image-alt",
+        "psi.a11y.image-alt"
+      ],
+      "quote": "<img loading=\"lazy\"/>",
+      "observation": "9 of 67 images on the home page, 3 of 55 on the services page and 3 of 49 on the products page have no alt attribute. Lighthouse also flags images without [alt] on the home page. The services and products snippets show Sanity CDN images with no alt.",
+      "impact": "Without an alt attribute, screen readers may announce file names or skip the image. Where the images carry meaning, such as case study or product visuals, that information is lost. Decorative images should be marked as decorative.",
+      "recommendation": "In the Sanity image component, output alt on every <img>. Use descriptive text for meaningful images, such as alt=\"Care team member using the member app\" (adjust to the actual image), and alt=\"\" for decorative ones. Consider making alt a required field in the CMS image schema.",
+      "verification": "Re-run the audit: missing_alt in p1.a11y.image-alt, p2.a11y.image-alt and p3.a11y.image-alt should be 0, and psi.a11y.image-alt should pass.",
+      "effort": "medium",
+      "confidence": 0.9,
+      "id": "F8",
+      "dimension": "accessibility"
+    },
+    {
+      "title": "Lighthouse reports insufficient colour contrast and small touch targets on the home page",
+      "severity": "medium",
+      "basis": "observed",
+      "evidence_ids": [
+        "psi.a11y.color-contrast",
+        "psi.a11y.target-size",
+        "psi.a11y.score"
+      ],
+      "quote": "<button class=\"announcement-banner-close\">",
+      "observation": "Lighthouse fails colour contrast for text in <span> elements and fails touch target size or spacing, naming the announcement-banner-close button. The home page accessibility score is 83/100. The evidence does not give the specific colours or ratios.",
+      "impact": "Low-contrast text is hard to read for users with low vision or in bright light. A small close button is hard to hit for people with motor impairments or on touch screens. Both can make the agency's messaging and calls to contact harder to use.",
+      "recommendation": "Identify the failing spans in Lighthouse's detailed output and raise text/background contrast to at least 4.5:1 for normal text. Give .announcement-banner-close a hit area of at least 24×24 CSS px, e.g. min-width:24px; min-height:24px; padding:8px, or more spacing from neighbouring targets.",
+      "verification": "Re-run PageSpeed: psi.a11y.color-contrast and psi.a11y.target-size should pass and psi.a11y.score should rise above 83.",
+      "effort": "medium",
+      "confidence": 0.8,
+      "id": "F9",
+      "dimension": "accessibility"
+    },
+    {
+      "title": "Heading levels skip from h2 to h4 in the 'Featured Work' section on all three pages",
+      "severity": "low",
+      "basis": "observed",
+      "evidence_ids": [
+        "p1.a11y.heading-order",
+        "p2.a11y.heading-order",
+        "p3.a11y.heading-order",
+        "psi.a11y.heading-order"
+      ],
+      "quote": "h2 “Featured Work” -> h4 “A first-year care experience built around the memb”",
+      "observation": "The heading structure skips one level on the home, services and products pages: an h2 'Featured Work' is followed by an h4 case-study card heading. Lighthouse flags <h4 class=\"card__heading\"> on the home page.",
+      "impact": "Screen reader users who navigate by headings get a distorted outline of the page, which makes it harder to scan the case studies that help persuade prospective clients.",
+      "recommendation": "Change the card heading from h4 to h3 in the shared case-study card component (class card__heading), and keep CSS sizing independent of the heading level.",
+      "verification": "Re-run the audit: p1.a11y.heading-order, p2.a11y.heading-order and p3.a11y.heading-order should show 0 skips, and psi.a11y.heading-order should pass.",
+      "effort": "low",
+      "confidence": 0.85,
+      "id": "F10",
+      "dimension": "accessibility"
+    },
+    {
+      "title": "Lighthouse estimates 7,161 KiB image savings; LCP is 4.7 s on mobile",
+      "severity": "high",
+      "basis": "observed",
+      "evidence_ids": [
+        "psi.perf.image-delivery-insight",
+        "psi.perf.lcp",
+        "psi.perf.speed-index",
+        "psi.perf.score"
+      ],
+      "quote": null,
+      "observation": "On the home page, Lighthouse (emulated mobile) flags \"Improve image delivery\" with estimated savings of 7,161 KiB, and reports LCP of 4.7 s, Speed Index of 5.3 s and a performance score of 77/100. The flagged images are served from cdn.sanity.io. No real-user field data exists for this URL, so these are lab numbers only.",
+      "impact": "Prospective enterprise clients and candidates arriving on a phone wait for image-heavy pages before seeing the capabilities and case studies that lead to an enquiry. The page is also heavy for visitors on slower connections.",
+      "recommendation": "For the cdn.sanity.io images on the home page, request resized and modern-format versions using Sanity's image URL parameters, e.g. append `?w=800&auto=format&q=75` and use `srcset`/`sizes` (e.g. `srcset=\"...?w=480&auto=format 480w, ...?w=900&auto=format 900w\" sizes=\"(max-width: 900px) 100vw, 900px\"`). Do the same on the /services/ and /products/ templates, which use the same CDN images up to 2000x2000. Also make sure the LCP image is not lazy-loaded and consider `fetchpriority=\"high\"` on it.",
+      "verification": "Re-run PageSpeed on the home page: psi.perf.image-delivery-insight estimated savings should drop sharply and psi.perf.lcp should fall.",
+      "effort": "medium",
+      "confidence": 0.85,
+      "id": "F11",
+      "dimension": "performance"
+    },
+    {
+      "title": "49 of 64 home-page images after the first three lack loading=\"lazy\"",
+      "severity": "medium",
+      "basis": "observed",
+      "evidence_ids": [
+        "p1.perf.lazy-images",
+        "p2.perf.lazy-images",
+        "p3.perf.lazy-images"
+      ],
+      "quote": null,
+      "observation": "The HTML check found that 49 of 64 images after the first three on the home page do not use loading=\"lazy\". The same pattern appears on /services/ (44 of 52) and /products/ (38 of 46). The home page has 67 images in total.",
+      "impact": "The browser may fetch dozens of large case-study and service images that the visitor has not scrolled to, competing with the content they actually came to read. This slows the pages that lead to an enquiry.",
+      "recommendation": "In the shared image component or template, add `loading=\"lazy\"` and `decoding=\"async\"` to every `<img>` after the first few (e.g. `<img loading=\"lazy\" decoding=\"async\" ...>`). Leave the first, most important image eager.",
+      "verification": "On re-audit, p1.perf.lazy-images, p2.perf.lazy-images and p3.perf.lazy-images should report few or no images after the first three without loading=\"lazy\".",
+      "effort": "low",
+      "confidence": 0.85,
+      "id": "F12",
+      "dimension": "performance"
+    },
+    {
+      "title": "Render-blocking CSS requests flagged by Lighthouse (est. 1,510 ms savings)",
+      "severity": "medium",
+      "basis": "observed",
+      "evidence_ids": [
+        "psi.perf.render-blocking-insight",
+        "psi.perf.fcp",
+        "p1.perf.blocking-scripts"
+      ],
+      "quote": null,
+      "observation": "Lighthouse lists render-blocking requests on the home page with estimated savings of 1,510 ms, including use.typekit.net/kah1zkz.css, /_astro/Layout.SFXIwop0.css and p.typekit.net/p.css. First Contentful Paint is 2.3 s. The HTML check separately finds one synchronous external script in the <head>, https://consent.cookiebot.com/uc.js, on all three pages checked.",
+      "impact": "Visitors see a blank page for longer on first load, which delays the first view of the agency's message on every page checked.",
+      "recommendation": "Inline the critical CSS from Layout.SFXIwop0.css (Astro's `inlineStylesheets: 'auto'` option can help), load the Typekit CSS with `<link rel=\"preload\" as=\"style\" onload=\"this.rel='stylesheet'\">` or switch to self-hosted fonts, and keep the Cookiebot script in the <head> but note that Cookiebot's own guidance generally requires it to load early. Test any change to its loading so consent still works.",
+      "verification": "Re-run PageSpeed: psi.perf.render-blocking-insight savings should shrink and psi.perf.fcp should fall below 2.3 s.",
+      "effort": "medium",
+      "confidence": 0.7,
+      "id": "F13",
+      "dimension": "performance"
+    },
+    {
+      "title": "All images on the three pages checked lack width/height attributes",
+      "severity": "low",
+      "basis": "observed",
+      "evidence_ids": [
+        "p1.perf.image-dimensions",
+        "p2.perf.image-dimensions",
+        "p3.perf.image-dimensions",
+        "psi.perf.cls"
+      ],
+      "quote": null,
+      "observation": "67 of 67 images on the home page, 55 of 55 on /services/ and 49 of 49 on /products/ have no width/height. Lighthouse nonetheless measured a CLS of 0 on the home page.",
+      "impact": "Since the measured home-page CLS is 0, there is no demonstrated shift today. Missing dimensions remain a risk if layout or CSS changes, and the other two pages were not measured by Lighthouse.",
+      "recommendation": "Output intrinsic dimensions in the image component. The Sanity filenames already contain them (e.g. 900x600), so render `<img width=\"900\" height=\"600\" ...>` or use CSS `aspect-ratio`.",
+      "verification": "On re-audit, p1.perf.image-dimensions, p2.perf.image-dimensions and p3.perf.image-dimensions should report 0 images without dimensions; psi.perf.cls should stay at 0.",
+      "effort": "low",
+      "confidence": 0.7,
+      "id": "F14",
+      "dimension": "performance"
+    },
+    {
+      "title": "Third-party consent and font resources have inefficient cache lifetimes and font-display",
+      "severity": "low",
+      "basis": "observed",
+      "evidence_ids": [
+        "psi.perf.cache-insight",
+        "psi.perf.font-display-insight"
+      ],
+      "quote": null,
+      "observation": "Lighthouse flags short cache lifetimes (est. 36 KiB savings) for Cookiebot and Typekit resources, and flags Typekit font files for font display (est. 30 ms savings).",
+      "impact": "The effect is small and mostly on third-party files the agency does not control, so it is a minor part of load time.",
+      "recommendation": "Add `font-display: swap` via the Typekit project settings (or self-host the fonts and set long `Cache-Control: max-age=31536000, immutable`). Leave Cookiebot's cache headers as they are, since they are set by the vendor.",
+      "verification": "Re-run PageSpeed: psi.perf.font-display-insight should pass and the cache insight should list fewer resources.",
+      "effort": "low",
+      "confidence": 0.6,
+      "id": "F15",
+      "dimension": "performance"
+    },
+    {
+      "title": "Only one enquiry label, \"Contact\", found on the services and products pages",
+      "severity": "high",
+      "basis": "observed",
+      "evidence_ids": [
+        "p1.content.calls-to-action",
+        "p2.content.calls-to-action",
+        "p3.content.calls-to-action",
+        "p2.content.page-text"
+      ],
+      "quote": "View our Products & Accelerators",
+      "observation": "The crawler found 2 distinct call-to-action labels on the home page (\"Contact\", \"Get to know us\") and only \"Contact\" on the services and products pages. The services page text moves from capabilities to products to case studies and offers no sentence inviting the reader to discuss a project. The closing line on the home and products pages is \"We are out to connect great brands with healthy solutions... and you're invited.\" followed by the label \"Connect\".",
+      "impact": "The goal is for prospective enterprise clients to enquire after reading capabilities and case studies. A visitor who finishes a service description or case study gets no specific next step. The generic \"Contact\" and \"Connect\" labels do not say what happens next or what the agency offers to discuss.",
+      "recommendation": "Add a closing block on /services/ and under each service on the home page with a specific enquiry link, e.g. \"Talk to us about CX Strategy\" linking to the contact form. Rename the footer \"Connect\" to \"Start a conversation\" and add a sentence such as \"Tell us what you're trying to achieve and we'll reply within [your response time].\" Put a \"Discuss a project like this\" link after each \"Read the Case Study\" link.",
+      "verification": "On a re-audit, p1.content.calls-to-action and p2.content.calls-to-action should list service-specific enquiry labels beyond \"Contact\".",
+      "effort": "low",
+      "confidence": 0.7,
+      "id": "F16",
+      "dimension": "content"
+    },
+    {
+      "title": "Home page's main in-body link is \"Get to know us\", and every service link reads \"Read a little more about us\"",
+      "severity": "medium",
+      "basis": "observed",
+      "evidence_ids": [
+        "p1.content.page-text",
+        "p1.content.calls-to-action"
+      ],
+      "quote": "Read a little more about us",
+      "observation": "After the opening statement the home page's link is \"Get to know us\". Each of the six service blocks ends with the identical link text \"Read a little more about us\", though the blocks describe different services (CX Strategy, Data & AI, Technology and others).",
+      "impact": "A prospective client assessing a particular capability sees six identical, vague labels that talk about the agency rather than the service. The labels don't say where each link goes, which makes it harder to pick the service they need and move toward an enquiry.",
+      "recommendation": "On the home page, replace each \"Read a little more about us\" with a label naming its service, such as \"Explore CX Strategy\" or \"Explore Data & AI\". Change \"Get to know us\" to something like \"See what we do\" if it leads to services, or keep it only if it leads to an About page.",
+      "verification": "p1.content.page-text should show distinct link labels per service block instead of six repeats of \"Read a little more about us\".",
+      "effort": "low",
+      "confidence": 0.65,
+      "id": "F17",
+      "dimension": "content"
+    },
+    {
+      "title": "Products page describes XpConnect® and XpGenerator® in one sentence each, with no audience or proof",
+      "severity": "medium",
+      "basis": "observed",
+      "evidence_ids": [
+        "p3.content.page-text",
+        "p3.content.word-count"
+      ],
+      "quote": "XpConnect® helps teams structure, manage, and publish content across platforms with less chaos and more control.",
+      "observation": "The products page has 295 words. Each product has one sentence and an \"Explore\" link. The XpConnect® sentence does not say which platforms or what kind of content. The XpGenerator® sentence mentions Adobe content and compliant PDFs but not the audience, such as life sciences teams. The page offers only \"Contact\" as an enquiry label.",
+      "impact": "Two software products are part of what the agency sells. A marketing or digital lead cannot tell from this page whether either product fits their problem, and there is no demo or enquiry link beside either product.",
+      "recommendation": "Under each product add 2–3 sentences covering who it is for, the problem it solves and the systems it works with. Add a product-specific enquiry link such as \"Request an XpGenerator® demo\". Change \"Explore XPConnect\" to \"Explore XpConnect®\" to match the product name.",
+      "verification": "p3.content.page-text should show longer product descriptions and a product-specific enquiry link, and p3.content.calls-to-action should list more than \"Contact\".",
+      "effort": "medium",
+      "confidence": 0.6,
+      "id": "F18",
+      "dimension": "content"
+    },
+    {
+      "title": "Service copy is abstract; case study teasers carry little outcome detail",
+      "severity": "medium",
+      "basis": "observed",
+      "evidence_ids": [
+        "p1.content.page-text",
+        "p2.content.page-text"
+      ],
+      "quote": "Connection isn’t what we make, it’s how we work.",
+      "observation": "The home page's first heading is \"Connection isn’t what we make, it’s how we work.\" Service blocks use lines such as \"Turn intelligence into action.\" and \"Make every moment more connected.\" The case study teasers are one line each, for example \"Making healthcare onboarding clearer from day one.\" Only one has a figure (\"1,000+ locations\"). The home page does say \"a customer experience company connecting strategy, creative, data, AI, and technology\".",
+      "impact": "The audience is enterprise marketing and digital teams, with healthcare case studies. The slogans don't tell them what problems the agency solves, so they have to open each case study to find evidence. Healthcare is the case-study focus, but the home page's service copy does not mention it.",
+      "recommendation": "Beside each case study link, add a one-line result in the form \"[client type]: [what changed]\". Add a sentence on the home page naming the sectors served, e.g. \"We work with enterprise brands, particularly in healthcare and life sciences.\" Keep the slogans as headings and put a plain-language line under each.",
+      "verification": "p1.content.page-text should show the sectors named near the opening statement and a result line beside each case study teaser.",
+      "effort": "medium",
+      "confidence": 0.5,
+      "id": "F19",
+      "dimension": "content"
+    }
+  ],
+  "synthesis": {
+    "executive_summary": "This is a customer experience agency whose site should lead enterprise prospects to get in touch after reading its capabilities and case studies. The weakest point is that pages give readers few clear next steps toward an enquiry: most services and products pages offer only a generic \"Contact\" link, and service links all use the same vague label. Search visibility and mobile speed also hold it back, with no page descriptions or main headings and slow image-heavy pages on phones; SEO scores 54 on our own HTML checks against 82 on Google's Lighthouse test of the home page. Accessibility scores 26 on our checks but 83 on Lighthouse, and the findings back the lower figure, including a missing page language and an unlabelled logo link, both cheap fixes.",
+    "priorities": [
+      {
+        "finding_id": "F16",
+        "rationale": "Adding specific enquiry links after services and case studies directly gives prospects the next step the site exists to produce."
+      },
+      {
+        "finding_id": "F11",
+        "rationale": "Resizing oversized images cuts the slow mobile load, so prospects reach the capabilities and case studies that lead to an enquiry instead of waiting or leaving."
+      },
+      {
+        "finding_id": "F1",
+        "rationale": "Writing meta descriptions puts the agency's own pitch in search results, bringing more qualified prospects to the site, at low effort."
+      },
+      {
+        "finding_id": "F2",
+        "rationale": "Adding a main heading to each key page helps search engines match the agency to the services prospects search for, and it is a quick template change."
+      },
+      {
+        "finding_id": "F17",
+        "rationale": "Renaming the six identical service links to name each service helps prospects find the capability they need and move toward contact."
+      }
+    ],
+    "quick_wins": [
+      "F16",
+      "F1",
+      "F2",
+      "F17",
+      "F7"
+    ],
+    "source": "ai"
+  },
+  "telemetry": [
+    {
+      "agent": "business-profiler",
+      "model": "anthropic/claude-sonnet-5.5",
+      "status": "ok",
+      "duration_ms": 5602.2,
+      "requests": 2,
+      "input_tokens": 9096,
+      "output_tokens": 558,
+      "grounding_retries": 0,
+      "error": null
+    },
+    {
+      "agent": "seo-specialist",
+      "model": "anthropic/claude-sonnet-5.5",
+      "status": "ok",
+      "duration_ms": 15290.0,
+      "requests": 1,
+      "input_tokens": 5118,
+      "output_tokens": 2239,
+      "grounding_retries": 0,
+      "error": null
+    },
+    {
+      "agent": "accessibility-specialist",
+      "model": "anthropic/claude-sonnet-5.5",
+      "status": "ok",
+      "duration_ms": 15716.3,
+      "requests": 1,
+      "input_tokens": 6458,
+      "output_tokens": 2265,
+      "grounding_retries": 0,
+      "error": null
+    },
+    {
+      "agent": "performance-specialist",
+      "model": "anthropic/claude-sonnet-5.5",
+      "status": "ok",
+      "duration_ms": 17199.8,
+      "requests": 1,
+      "input_tokens": 10134,
+      "output_tokens": 2444,
+      "grounding_retries": 0,
+      "error": null
+    },
+    {
+      "agent": "content-specialist",
+      "model": "anthropic/claude-sonnet-5.5",
+      "status": "ok",
+      "duration_ms": 19354.0,
+      "requests": 1,
+      "input_tokens": 8903,
+      "output_tokens": 2110,
+      "grounding_retries": 0,
+      "error": null
+    },
+    {
+      "agent": "synthesizer",
+      "model": "anthropic/claude-opus-5.5",
+      "status": "ok",
+      "duration_ms": 21323.7,
+      "requests": 2,
+      "input_tokens": 17060,
+      "output_tokens": 2311,
+      "grounding_retries": 0,
+      "error": null
+    }
+  ],
+  "limitations": [
+    "3 page(s) were audited; the rest of the site was not visited.",
+    "What the business is and what its site is for was inferred by AI from the pages, not confirmed by anyone. Priorities rest on that reading; state the goal in the form to set it yourself.",
+    "Checks with ids starting p1, p2… read the HTML and headers the server returns, without running JavaScript. Rendered behaviour (Core Web Vitals, colour contrast) comes only from Google PageSpeed Insights, which measured the first page once on an emulated mid-range phone; other pages were not measured that way, and lab numbers vary from run to run.",
+    "The response time under Evidence is one request from the machine running this tool.",
+    "Scores are a weighted pass rate of the automated checks listed under Evidence. They are not produced by the AI and are not comparable to Lighthouse scores."
+  ]
+}

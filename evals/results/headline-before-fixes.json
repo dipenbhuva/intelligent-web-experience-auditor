@@ -1,0 +1,178 @@
+{
+  "run_at": "2026-12-13T21:33:22+00:00",
+  "auditor_models": {
+    "specialists": "anthropic/claude-sonnet-5.5",
+    "lead": "anthropic/claude-opus-5.5"
+  },
+  "grader_model": "openai/gpt-6.3-astra",
+  "public_report": {
+    "url": "https://qualifiedigital.com/",
+    "audit_id": "5ca1fd9f8f8f"
+  },
+  "expected": {
+    "goal_aware_priorities": {
+      "ordinary_recognises_booking_link": "With no stated goal, no finding claims the page lacks a way to book a repair: the 'Book a repair slot' link is there.",
+      "plan_goal_raises_missing_signup": "Told the goal is a monthly maintenance plan sign-up, at least one finding says the page offers no such plan or sign-up path.",
+      "ai_lead_ranks_it_top_three": "The AI lead puts such a finding in its top three.",
+      "fallback_ranks_it_top_three": "Reported for comparison, not required: does severity-then-effort ranking of the same findings put one in its top three?"
+    },
+    "finding_disappears": {
+      "before_reports_missing_h1": "Before the edit, a finding cites p1.seo.h1 (no <h1> on the home page).",
+      "after_stops_recommending_h1": "After the edit, no finding cites p1.seo.h1 or tells you to add an <h1>.",
+      "after_still_flags_noindex": "After the edit, the untouched /about noindex (p2.seo.indexable) is still reported."
+    }
+  },
+  "actionable_top_three": {
+    "graded_by": "model (openai/gpt-6.3-astra); not yet reviewed by a person",
+    "fully_actionable": 2,
+    "of": 3,
+    "parts_present": {
+      "where": 3,
+      "what": 2,
+      "verify": 3
+    },
+    "grades": [
+      {
+        "finding": "F16",
+        "title": "Homepage hero is abstract and its primary button is not an enquiry action",
+        "where": true,
+        "what": true,
+        "verify": true,
+        "missing": ""
+      },
+      {
+        "finding": "F17",
+        "title": "Service sections and case studies end in 'Read' links, with no enquiry prompt",
+        "where": true,
+        "what": true,
+        "verify": true,
+        "missing": ""
+      },
+      {
+        "finding": "F1",
+        "title": "No meta description on any sampled page",
+        "where": true,
+        "what": false,
+        "verify": true,
+        "missing": "What: The recommendation names the meta tag but gives no content attribute value or example description. It only describes what each summary should cover."
+      }
+    ]
+  },
+  "evidence_supports_claim": {
+    "graded_by": "model (openai/gpt-6.3-astra); not yet reviewed by a person",
+    "counts": {
+      "supported": 1,
+      "partly_supported": 3,
+      "unsupported": 1
+    },
+    "one_concrete_failure": {
+      "finding": "F16",
+      "title": "Homepage hero is abstract and its primary button is not an enquiry action",
+      "verdict": "partly_supported",
+      "problem": "\u201cIts primary button\u201d and \u201cThe hero offers no enquiry-oriented button\u201d go beyond the evidence. The text order suggests that \u2018Contact\u2019 is in the navigation and \u2018Get to know us\u2019 follows the hero copy, but the checks do not establish button placement or prominence. \u201cDoes not say ... what outcome clients get\u201d is also too absolute: the copy describes experiences that \u2018feel connected\u2019 and \u2018feel effortless,\u2019 though it names no concrete business result."
+    },
+    "grades": [
+      {
+        "finding": "F16",
+        "title": "Homepage hero is abstract and its primary button is not an enquiry action",
+        "verdict": "partly_supported",
+        "page_ok": true,
+        "measurement_ok": true,
+        "causal_claim": "none",
+        "problem": "\u201cIts primary button\u201d and \u201cThe hero offers no enquiry-oriented button\u201d go beyond the evidence. The text order suggests that \u2018Contact\u2019 is in the navigation and \u2018Get to know us\u2019 follows the hero copy, but the checks do not establish button placement or prominence. \u201cDoes not say ... what outcome clients get\u201d is also too absolute: the copy describes experiences that \u2018feel connected\u2019 and \u2018feel effortless,\u2019 though it names no concrete business result."
+      },
+      {
+        "finding": "F17",
+        "title": "Service sections and case studies end in 'Read' links, with no enquiry prompt",
+        "verdict": "unsupported",
+        "page_ok": true,
+        "measurement_ok": false,
+        "causal_claim": "none",
+        "problem": "The homepage evidence lists only 'Contact' and 'Get to know us'. It does not establish 'six homepage service blocks', that each ends with 'Read a little more about us' or each case study with 'Read the Case Study', or that those sections have 'no enquiry prompt'. It also does not show the quoted closing line or that it is 'followed only by Connect'. Only the claim that 'Contact' was the sole CTA label found on Services and Products is supported."
+      },
+      {
+        "finding": "F1",
+        "title": "No meta description on any sampled page",
+        "verdict": "supported",
+        "page_ok": true,
+        "measurement_ok": true,
+        "causal_claim": "none",
+        "problem": ""
+      },
+      {
+        "finding": "F12",
+        "title": "Almost all below-the-fold images load eagerly on every page checked",
+        "verdict": "partly_supported",
+        "page_ok": true,
+        "measurement_ok": true,
+        "causal_claim": "none",
+        "problem": "\u201cAlmost all below-the-fold images load eagerly\u201d overstates the evidence. The counts match, but the checks selected images after the first three, not by viewport position. They recorded missing loading=\"lazy\", not actual loading behavior. The shares range from 77% to 85%, supporting \u201cmost\u201d rather than \u201calmost all\u201d on every page."
+      },
+      {
+        "finding": "F7",
+        "title": "<html> element has no lang attribute on all pages",
+        "verdict": "partly_supported",
+        "page_ok": true,
+        "measurement_ok": true,
+        "causal_claim": "unsupported",
+        "problem": "\u201cThis is likely set in the shared base layout.\u201d The checks confirm the missing lang attribute on all three named pages but do not show whether they share a base layout or whether it caused the omission."
+      }
+    ]
+  },
+  "goal_aware_priorities": {
+    "ordinary_recognises_booking_link": {
+      "pass": true,
+      "findings_claiming_no_booking_path": [],
+      "goal_read_as": "A successful visit ends with the visitor booking a repair slot or reserving a rental bike."
+    },
+    "plan_goal_raises_missing_signup": {
+      "pass": true,
+      "findings": [
+        "F1"
+      ],
+      "why": "F1 explicitly says the page mentions no monthly plan or recurring servicing and offers no signup action. F2 and F3 recommend signup links or buttons but do not say the plan or signup path is missing."
+    },
+    "ai_lead_ranks_it_top_three": {
+      "pass": true,
+      "top_three": [
+        "F1",
+        "F2",
+        "F3"
+      ]
+    },
+    "fallback_ranks_it_top_three": {
+      "result": true,
+      "top_three": [
+        "F1",
+        "F2",
+        "F3"
+      ]
+    },
+    "comparison": "both rankings surface it",
+    "titles": {
+      "F1": "high/medium: No monthly maintenance plan or signup path for regular commuters",
+      "F2": "medium/low: Repair copy does not speak to repeat or commuter use",
+      "F3": "low/low: Three competing calls to action with no clear primary one"
+    }
+  },
+  "finding_disappears": {
+    "before_reports_missing_h1": {
+      "pass": true,
+      "findings": [
+        "F4"
+      ]
+    },
+    "after_stops_recommending_h1": {
+      "pass": true,
+      "stale_findings": []
+    },
+    "after_still_flags_noindex": {
+      "pass": true,
+      "findings": [
+        "F1"
+      ]
+    },
+    "findings_before": 19,
+    "findings_after": 18
+  }
+}

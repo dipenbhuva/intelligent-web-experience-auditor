@@ -1,0 +1,290 @@
+{
+ "id": "https://northwind.test/",
+ "loadingExperience": {
+  "id": "https://northwind.test/",
+  "overall_category": "AVERAGE",
+  "metrics": {
+   "LARGEST_CONTENTFUL_PAINT_MS": {
+    "percentile": 3120,
+    "category": "AVERAGE"
+   },
+   "INTERACTION_TO_NEXT_PAINT": {
+    "percentile": 180,
+    "category": "FAST"
+   },
+   "CUMULATIVE_LAYOUT_SHIFT_SCORE": {
+    "percentile": 27,
+    "category": "SLOW"
+   },
+   "FIRST_CONTENTFUL_PAINT_MS": {
+    "percentile": 2100,
+    "category": "AVERAGE"
+   }
+  }
+ },
+ "lighthouseResult": {
+  "finalUrl": "https://northwind.test/",
+  "lighthouseVersion": "12.8.0",
+  "fetchTime": "2026-12-01T10:00:00.000Z",
+  "categories": {
+   "performance": {
+    "score": 0.46,
+    "auditRefs": [
+     {
+      "id": "first-contentful-paint",
+      "weight": 10
+     },
+     {
+      "id": "largest-contentful-paint",
+      "weight": 25
+     },
+     {
+      "id": "total-blocking-time",
+      "weight": 30
+     },
+     {
+      "id": "cumulative-layout-shift",
+      "weight": 25
+     },
+     {
+      "id": "speed-index",
+      "weight": 10
+     },
+     {
+      "id": "render-blocking-resources",
+      "weight": 0
+     },
+     {
+      "id": "unsized-images",
+      "weight": 0
+     },
+     {
+      "id": "uses-text-compression",
+      "weight": 0
+     },
+     {
+      "id": "server-response-time",
+      "weight": 0
+     }
+    ]
+   },
+   "accessibility": {
+    "score": 0.81,
+    "auditRefs": [
+     {
+      "id": "color-contrast",
+      "weight": 7
+     },
+     {
+      "id": "html-has-lang",
+      "weight": 7
+     },
+     {
+      "id": "image-alt",
+      "weight": 10
+     },
+     {
+      "id": "aria-hidden-body",
+      "weight": 10
+     }
+    ]
+   },
+   "best-practices": {
+    "score": 0.96,
+    "auditRefs": [
+     {
+      "id": "is-on-https",
+      "weight": 5
+     }
+    ]
+   },
+   "seo": {
+    "score": 0.92,
+    "auditRefs": [
+     {
+      "id": "meta-description",
+      "weight": 1
+     },
+     {
+      "id": "document-title",
+      "weight": 1
+     }
+    ]
+   }
+  },
+  "audits": {
+   "first-contentful-paint": {
+    "id": "first-contentful-paint",
+    "title": "First Contentful Paint",
+    "score": 0.55,
+    "scoreDisplayMode": "numeric",
+    "displayValue": "2.9 s",
+    "numericValue": 2890.4,
+    "numericUnit": "millisecond"
+   },
+   "largest-contentful-paint": {
+    "id": "largest-contentful-paint",
+    "title": "Largest Contentful Paint",
+    "score": 0.21,
+    "scoreDisplayMode": "numeric",
+    "displayValue": "5.8 s",
+    "numericValue": 5810.2,
+    "numericUnit": "millisecond"
+   },
+   "total-blocking-time": {
+    "id": "total-blocking-time",
+    "title": "Total Blocking Time",
+    "score": 0.93,
+    "scoreDisplayMode": "numeric",
+    "displayValue": "110 ms",
+    "numericValue": 110.0,
+    "numericUnit": "millisecond"
+   },
+   "cumulative-layout-shift": {
+    "id": "cumulative-layout-shift",
+    "title": "Cumulative Layout Shift",
+    "score": 0.62,
+    "scoreDisplayMode": "numeric",
+    "displayValue": "0.19",
+    "numericValue": 0.187,
+    "numericUnit": "unitless"
+   },
+   "speed-index": {
+    "id": "speed-index",
+    "title": "Speed Index",
+    "score": 0.48,
+    "scoreDisplayMode": "numeric",
+    "displayValue": "5.9 s",
+    "numericValue": 5903.0,
+    "numericUnit": "millisecond"
+   },
+   "render-blocking-resources": {
+    "id": "render-blocking-resources",
+    "title": "Eliminate render-blocking resources",
+    "score": 0.0,
+    "scoreDisplayMode": "metricSavings",
+    "displayValue": "Est savings of 1,240 ms",
+    "details": {
+     "type": "table",
+     "items": [
+      {
+       "url": "https://northwind.test/js/vendor.js",
+       "wastedMs": 780
+      },
+      {
+       "url": "https://northwind.test/css/site.css",
+       "wastedMs": 460
+      }
+     ]
+    }
+   },
+   "unsized-images": {
+    "id": "unsized-images",
+    "title": "Image elements do not have explicit width and height",
+    "score": 0.5,
+    "scoreDisplayMode": "metricSavings",
+    "details": {
+     "type": "table",
+     "items": [
+      {
+       "node": {
+        "snippet": "<img src=\"/img/cup.jpg\">",
+        "selector": "main > img"
+       }
+      }
+     ]
+    }
+   },
+   "uses-text-compression": {
+    "id": "uses-text-compression",
+    "title": "Enable text compression",
+    "score": 1.0,
+    "scoreDisplayMode": "metricSavings"
+   },
+   "server-response-time": {
+    "id": "server-response-time",
+    "title": "Initial server response time was short",
+    "score": 1.0,
+    "scoreDisplayMode": "informative"
+   },
+   "color-contrast": {
+    "id": "color-contrast",
+    "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+    "score": 0,
+    "scoreDisplayMode": "binary",
+    "details": {
+     "type": "table",
+     "items": [
+      {
+       "node": {
+        "snippet": "<a href=\"/subscribe\">Start a subscription</a>",
+        "selector": "main > a"
+       }
+      },
+      {
+       "node": {
+        "snippet": "<p class=\"muted\">Subscriptions pause any time.</p>"
+       }
+      },
+      {
+       "node": {
+        "snippet": "<span>three</span>"
+       }
+      },
+      {
+       "node": {
+        "snippet": "<span>four</span>"
+       }
+      }
+     ]
+    }
+   },
+   "html-has-lang": {
+    "id": "html-has-lang",
+    "title": "`<html>` element does not have a `[lang]` attribute",
+    "score": 0,
+    "scoreDisplayMode": "binary",
+    "details": {
+     "type": "table",
+     "items": [
+      {
+       "node": {
+        "snippet": "<html>"
+       }
+      }
+     ]
+    }
+   },
+   "image-alt": {
+    "id": "image-alt",
+    "title": "Image elements have `[alt]` attributes",
+    "score": 1,
+    "scoreDisplayMode": "binary"
+   },
+   "aria-hidden-body": {
+    "id": "aria-hidden-body",
+    "title": "`[aria-hidden=\"true\"]` is not present on the document `<body>`",
+    "score": null,
+    "scoreDisplayMode": "notApplicable"
+   },
+   "meta-description": {
+    "id": "meta-description",
+    "title": "Document does not have a meta description",
+    "score": 0,
+    "scoreDisplayMode": "binary"
+   },
+   "document-title": {
+    "id": "document-title",
+    "title": "Document has a `<title>` element",
+    "score": 1,
+    "scoreDisplayMode": "binary"
+   },
+   "is-on-https": {
+    "id": "is-on-https",
+    "title": "Uses HTTPS",
+    "score": 1,
+    "scoreDisplayMode": "binary"
+   }
+  }
+ }
+}
